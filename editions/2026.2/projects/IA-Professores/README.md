@@ -18,78 +18,80 @@
 
 ## Proposta
 
-O projeto consiste na realização de uma oficina formativa e interativa, com duração de 30 a 40 minutos, destinada a professores do 1º ao 5º ano do Ensino Fundamental da rede pública. A atividade apresenta, de maneira introdutória, acessível e prática, possibilidades de utilização da inteligência artificial generativa na profissão docente — especialmente no planejamento de aulas, elaboração e adaptação de atividades, produção de relatórios e organização do trabalho pedagógico.
+O projeto consiste na realização de uma oficina formativa teórico-prática, com duração de 40 minutos, destinada a professores do 1º ao 5º ano do Ensino Fundamental da rede pública. A atividade apresenta, de maneira introdutória, acessível e aplicada, possibilidades de utilização da inteligência artificial generativa na profissão docente — com foco no planejamento de aulas, elaboração e adaptação de atividades e organização do trabalho pedagógico.
 
-Além das possibilidades de uso e estruturação de solicitações (*engenharia de prompt*), a oficina aborda limitações e cuidados essenciais: ocorrência de erros conceituais e alucinações, vieses algorítmicos, diretrizes atuais do Ministério da Educação (MEC), necessidade de revisão humana e proteção de dados pessoais de alunos (LGPD). O propósito é oferecer aos professores ferramentas práticas e orientação crítica para compreender a IA como instrumento auxiliar, subordinado ao julgamento pedagógico e à responsabilidade profissional do docente.
+Por meio de uma dinâmica comparativa ("antes e depois") utilizando a estrutura de engenharia de prompt **COSTAR-A** (*Contexto, Objetivo, Estilo, Tom, Audiência e Resposta*), os docentes experimentam na prática como a contextualização melhora a resposta da ferramenta. Paralelamente, a oficina trabalha limitações críticas e cuidados legais: ocorrência de alucinações e erros conceituais, necessidade de revisão pedagógica humana, diretrizes do Ministério da Educação (MEC) e proteção de dados pessoais de alunos conforme a Lei Geral de Proteção de Dados (LGPD).
 
 ---
 
 ## Problema e Contexto
 
-A expansão recente das ferramentas de inteligência artificial generativa tornou possível produzir textos, atividades, explicações, imagens e planejamentos em poucos segundos. Embora essas tecnologias já estejam integrando o cotidiano escolar, a facilidade de acesso não garante que seus usuários compreendam seu funcionamento probabilístico, suas limitações ou as implicações éticas e legais de seu uso na educação.
+A rápida popularização das ferramentas de inteligência artificial generativa permite produzir textos, planos de aula e avaliações em segundos. Contudo, a facilidade de acesso não garante que os professores compreendam o funcionamento probabilístico dessas ferramentas, suas limitações ou os riscos legais de seu uso no ambiente escolar.
 
-Para professores do Ensino Fundamental I, essa questão é especialmente sensível. Esses profissionais atuam diretamente com crianças e realizam atividades que exigem adequação rigorosa do conteúdo à faixa etária, ao nível de alfabetização e às especificidades de cada turma. Uma resposta gerada por IA pode apresentar linguagem convincente, mas conter erros conceituais ou ser inadequada à etapa de aprendizagem. Além disso, há o risco recorrente de inserção inadvertida de dados sensíveis de estudantes (nomes, diagnósticos, dificuldades de aprendizagem e relatórios individuais) em ferramentas externas.
+No Ensino Fundamental I, esse cenário exige atenção redobrada: as atividades demandam adequação rigorosa à faixa etária, ao nível de alfabetização e à realidade material da escola. Além disso, observou-se na prática escolar uma disparidade significativa entre os docentes: enquanto professores mais jovens ou familiarizados com tecnologia já utilizam a IA no cotidiano — porém muitas vezes de forma apressada, com *prompts* vagos ou inserindo nomes e relatórios reais de alunos —, docentes mais velhos ou com menor letramento digital ainda desconhecem o funcionamento básico da ferramenta e sentem insegurança para utilizá-la.
 
-Nesse contexto, o problema central do projeto é: **Como a inteligência artificial pode auxiliar o trabalho do professor sem substituir seu julgamento pedagógico e sem introduzir novos riscos à atividade docente?**
+Nesse contexto, o problema central do projeto é: **Como capacitar professores com diferentes níveis de familiaridade digital para que utilizem a inteligência artificial como ferramenta auxiliar de planejamento, preservando o julgamento pedagógico humano e a privacidade dos estudantes?**
 
 ---
 
-## Público-Alvo
+## Público-Alvo e Escolas Parceiras
 
-Professores do 1º ao 5º ano do Ensino Fundamental da rede pública de ensino (atendidos em horários de formação coletiva como ATPC).
+Professores do 1º ao 5º ano do Ensino Fundamental da rede pública estadual, atendidos presencialmente durante horários coletivos de formação docente (ATPC). A atividade foi estruturada para **não exigir conhecimentos prévios** em computação ou IA.
 
-A atividade foi desenhada para **não exigir conhecimentos prévios** em computação, programação ou inteligência artificial, adaptando-se tanto a docentes que nunca utilizaram ferramentas generativas quanto àqueles que já as utilizam de forma intuitiva no dia a dia.
+### Escolas Parceiras (Contatos Institucionais para Continuidade)
+- **Aplicação 1:** Escola Estadual Celestino de Campos — Rede Pública Estadual (Contato institucional: `[PREENCHER: e-mail institucional ou telefone público da secretaria da escola]`)
+- **Aplicação 2:** E.E. Professora Maria Colevati Rodrigues — Rede Pública Estadual (Contato institucional: `[PREENCHER: e-mail institucional ou telefone público da secretaria da escola]`)
 
 ---
 
 ## Objetivos
 
 ### Objetivo Geral
-Apresentar a professores do Ensino Fundamental I possibilidades, limitações e cuidados relacionados ao uso de inteligência artificial generativa na profissão docente, promovendo uma utilização crítica, segura, prática e pedagogicamente responsável.
+Capacitar professores do Ensino Fundamental I para o uso crítico, prático, seguro e pedagogicamente responsável da inteligência artificial generativa no planejamento escolar.
 
 ### Objetivos Específicos
-- Apresentar o conceito de IA generativa e seu funcionamento básico em linguagem clara e acessível.
-- Demonstrar aplicações práticas no planejamento de aulas, adaptação de textos e criação de atividades.
-- Ensinar uma estrutura prática para formulação de boas solicitações (*engenharia de prompt*).
-- Alertar sobre alucinações, erros conceituais, vieses e limitações inerentes aos modelos.
-- Orientar sobre privacidade, LGPD (anonimização de dados de alunos), configuração de privacidade nas ferramentas e diretrizes do MEC.
-- Reforçar o papel insubstituível da supervisão e do julgamento pedagógico humano.
+- Apresentar o conceito de IA generativa de forma acessível a docentes com diferentes níveis de familiaridade tecnológica.
+- Ensinar a estrutura **COSTAR-A** (*Contexto, Objetivo, Estilo, Tom, Audiência e Resposta*) para formulação eficaz de solicitações (*prompts*).
+- Demonstrar, por meio de comparação prática, a diferença entre um *prompt* genérico e um *prompt* contextualizado.
+- Alertar sobre alucinações, erros científicos/conceituais, vieses e a necessidade indispensável de revisão humana.
+- Orientar sobre privacidade, LGPD (anonimização de dados de alunos), desativação do compartilhamento de dados para treinamento nos ajustes da IA e diretrizes do MEC.
 
 ---
 
-## Experiência e Roteiro para Reaplicação
+## Experiência e Roteiro para Reaplicação (Versão Final)
 
-A versão final consolidada da atividade evoluiu de um formato puramente expositivo (Aplicação 1) para uma **oficina teórico-prática** (Aplicação 2), recomendada para futuras reaplicações.
+A versão final consolidada da oficina foi estruturada para ser aplicada em **40 minutos**, dividindo os docentes em pequenos grupos (4 a 6 professores por mesa) acompanhados por 1 a 2 facilitadores da equipe com notebooks conectados ao Google Gemini.
 
-### Requisitos e Preparação
-- **Duração recomendada:** 30 a 40 minutos.
-- **Tamanho do grupo:** 15 a 30 professores (divididos em subgrupos de 5 a 6 docentes para a dinâmica prática, com 1 facilitador por grupo).
-- **Preparação do espaço e equipamentos:** Sala com projetor/telão para apresentação de slides e exibição dos resultados; 1 notebook com acesso à internet e conta em ferramenta de IA generativa (ex.: Google Gemini ou ChatGPT) por subgrupo (levados pelos próprios facilitadores para não depender da infraestrutura da escola).
-- **Alternativa sem Internet:** Slides salvos localmente em PDF/PPTX, capturas de tela pré-gravadas das interações com a IA e realização da dinâmica de construção de *prompts* em papel impresso.
+### Preparação e Alternativas Técnicas
+- **Equipamentos necessários:** Projetor/telão para slides; 1 notebook por grupo (levados pelos facilitadores) com acesso ao Google Gemini e internet móvel roteada pela equipe (para não depender do Wi-Fi escolar).
+- **Materiais impressos:** Fichas da *Atividade 1*, *Atividade 2 (COSTAR-A)*, *Ficha do Facilitador* (disponíveis em `LEXIS_materiais_oficina_17-11-2026.pdf`) e cartilhas educativas impressas do CERT.br.
+- **Alternativa sem Internet:** Slides em PDF offline e realização das fichas de construção de *prompts* de forma manuscrita em grupo, analisando exemplos pré-impressos de respostas da IA.
 
-### Roteiro da Oficina (Versão Final)
+### Roteiro Detalhado da Oficina (40 Minutos)
 
-| Etapa | Tempo | Atividade e Instruções para o Facilitador |
+| Horário / Tempo | Etapa | Condução e Instruções para o Facilitador |
 | :--- | :---: | :--- |
-| **1. Abertura e Diagnóstico** | 5 min | Apresentação da equipe e do projeto. Aplicação do formulário inicial (via QR Code no telão ou impresso) para mapear o nível de familiaridade dos docentes com IA. |
-| **2. Introdução e Prática Inicial** | 8 min | Contextualização breve sobre IA generativa. Divisão dos professores em grupos (5 a 6 pessoas). **Dinâmica Parte 1:** Solicitar que cada grupo crie, sem instruções prévias de técnica, um planejamento de aula para o EF I usando a IA no notebook do facilitador. Os facilitadores observam e anotam dificuldades (falta de contexto, prompts vagos, inserção de dados reais). |
-| **3. Engenharia de Prompt e Cuidados** | 12 min | Exposição dialogada baseada no modelo estruturado de prompt (*Contexto, Objetivo, Estilo, Tom, Público-alvo e Formato de Resposta*). Abordagem prática sobre **LGPD e privacidade** (importância de anonimizar nomes de alunos/escolas e como desativar o uso de dados para treinamento nos ajustes da IA) e diretrizes do **MEC**. |
-| **4. Prática Guiada e Comparação** | 10 min | **Dinâmica Parte 2:** Os grupos refazem o planejamento de aula aplicando a estrutura de prompt aprendida, com mediação dos facilitadores. Em seguida, projeta-se o antes e o depois no telão para debate coletivo sobre a melhoria na qualidade pedagógica da resposta e votação descontraída do melhor plano gerado. |
-| **5. Encerramento e Avaliação** | 5 min | Entrega das cartilhas educativas impressas do CERT.br, reforço sobre a revisão crítica humana e aplicação do formulário final de avaliação. |
+| **3 min** | **1. Acolhida e Regras de Segurança** | Apresentação da equipe LEXIS, objetivo da oficina e regra essencial de segurança: usar apenas dados fictícios/anonimizados durante toda a prática. |
+| **8 min** | **2. Atividade 1 — Desafio Inicial (Prompt Livre)** | **Dinâmica:** Propor aos grupos o desafio de criar um planejamento de aula de Ciências sobre o *ciclo da água* (5º ano, 50 min, com participação ativa e avaliação) usando o Gemini livremente, sem instruções prévias. **Papel do facilitador:** Não interferir na escrita do *prompt*; apenas observar e preencher a *Ficha do Facilitador* (10 indicadores). |
+| **4 min** | **3. Debriefing Inicial** | Discussão rápida com a sala: *O que foi difícil? O que faltou especificar para a IA entender a realidade da turma?* |
+| **6 min** | **4. Exposição: Estrutura COSTAR-A** | Explicação objetiva dos 6 elementos do modelo **COSTAR-A** (*Contexto, Objetivo, Estilo, Tom, Audiência, Resposta*) aplicados ao planejamento escolar. |
+| **10 min** | **5. Atividade 2 — Aprimorando com COSTAR-A** | **Dinâmica:** Os grupos preenchem a tabela COSTAR-A na ficha impressa e refazem o mesmo planejamento de Ciências no Gemini. **Papel do facilitador:** Atuar como mediador, fazendo perguntas que ajudem o grupo a explicitar contexto escolar, recursos reais e diversidade de ritmos de aprendizagem, sem escrever o *prompt* por eles. |
+| **5 min** | **6. Comparação Crítica ("Antes e Depois")** | Os grupos comparam a 1ª e a 2ª resposta do Gemini, identificando o que melhorou (clareza, adequação ao 5º ano, sequência temporal) e o que ainda exige revisão humana (erros conceituais ou atividades inviáveis). |
+| **4 min** | **7. LGPD, Diretrizes MEC e Encerramento** | Orientações práticas sobre anonimização de dados de alunos (LGPD), diretrizes do MEC, entrega das cartilhas impressas do CERT.br e aplicação do formulário/coleta de feedback. *(Nota: Caso o tempo aperte, priorizar a conclusão da Etapa 2, a comparação e as orientações de LGPD).* |
 
 ---
 
 ## Materiais para Reutilização
 
-Abaixo estão organizados os materiais necessários para compreender e reaplicar a oficina:
+Todos os instrumentos desenvolvidos para a execução e replicação da oficina estão organizados abaixo:
 
 | Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
 | --- | --- | --- | --- |
-| **Slides da Apresentação** | Apoio visual durante toda a oficina (conceitos, estrutura de prompt, exemplos de anonimização e QR codes dos formulários). | `[PREENCHER: Inserir link ou caminho do arquivo de slides no repositório, ex: ./Apresentacao_Final.pdf]` | Projetor/telão e computador. Salvar cópia local caso falhe a internet. |
-| **Cartilhas Educativas CERT.br** | Material de apoio entregue aos docentes ao final para consulta e uso em sala de aula sobre cidadania digital, vazamento de dados e IA. | [Cartilhas CERT.br](https://cartilhas.cert.br/) *(Fascículos: Inteligência Artificial; Vazamento de Dados; Golpes)* | Imprimir cópias físicas previamente ou disponibilizar o link/QR Code aos professores. |
-| **Formulário Inicial (Diagnóstico)** | Aplicado nos primeiros 5 minutos para avaliar o uso prévio e a autopercepção de preparo dos docentes. | [Visualizar Formulário Inicial](https://docs.google.com/forms/d/e/1FAIpQLSfVxa5vaCESgtoOpHu1qVy7ppFUPwYMAPYR74qyj-NAXzg3Sw/viewform) | Duplicar o formulário na conta Google do facilitador antes da oficina para coletar novas respostas; ter versão impressa de backup. |
-| **Formulário Final (Avaliação)** | Aplicado nos últimos 5 minutos para avaliar percepção de riscos, potencial de uso e feedback da oficina. | [Visualizar Formulário Final](https://docs.google.com/forms/d/e/1FAIpQLSdOLP4RHm1jl69yq5PMJLT6RHlmJQW_xLo-HCWvjSAGRpXa1w/viewform) | Duplicar o formulário antes da aplicação e atualizar o QR Code no último slide. |
-| **Roteiro / Documentação Complementar** | Material de apoio utilizado como base teórica e estrutural da atividade. | `IA na Prática Docente - EX071.pdf` (nesta pasta) | Leitura prévia pela equipe facilitadora. |
+| **Caderno de Materiais da Oficina (Fichas + Guia)** | Contém as 4 peças operacionais da oficina: **Atividade 1** (Desafio Inicial), **Atividade 2** (Tabela COSTAR-A), **Ficha do Facilitador** (rubrica de observação de 10 itens) e **Guia Rápido de Condução** (roteiro minuto a minuto). | `LEXIS_materiais_oficina_17-11-2026.pdf` *(nesta pasta)* | Imprimir 1 cópia das Atividades 1 e 2 por grupo de professores e 1 Ficha do Facilitador por membro da equipe. |
+| **Slides da Apresentação Final** | Apoio visual com conceitos de IA, esquema visual do COSTAR-A, exemplos de anonimização e dicas de configuração de privacidade. | `[PREENCHER: link ou nome do arquivo de slides, ex: Slides_Oficina_Final.pdf]` | Projetor/telão e computador. Salvar versão em PDF para uso offline. |
+| **Cartilhas Educativas CERT.br** | Material de apoio impresso distribuído aos docentes no encerramento para consulta e uso pedagógico em sala de aula. | [Cartilhas CERT.br](https://cartilhas.cert.br/) *(Fascículos: Inteligência Artificial; Vazamento de Dados; Golpes)* | Imprimir cópias físicas previamente ou disponibilizar o link aos professores. |
+| **Formulários de Diagnóstico e Avaliação** | Questionários pré e pós-oficina para mapear familiaridade inicial, percepção de riscos e intenção de uso. | [Formulário Inicial](https://docs.google.com/forms/d/e/1FAIpQLSfVxa5vaCESgtoOpHu1qVy7ppFUPwYMAPYR74qyj-NAXzg3Sw/viewform) / [Formulário Final](https://docs.google.com/forms/d/e/1FAIpQLSdOLP4RHm1jl69yq5PMJLT6RHlmJQW_xLo-HCWvjSAGRpXa1w/viewform) | Duplicar os formulários antes da aplicação; recomenda-se reservar 5 minutos dedicados ao final para garantir o preenchimento. |
+| **Documentação Base do Projeto** | Relatório técnico complementar da atividade extensionista. | `IA na Prática Docente - EX071.pdf` *(nesta pasta)* | Leitura de referência para futuras equipes. |
 
 ---
 
@@ -97,10 +99,10 @@ Abaixo estão organizados os materiais necessários para compreender e reaplicar
 
 | Risco Detectado | Impacto | Estratégia de Mitigação Aplicada |
 | :--- | :--- | :--- |
-| **Instabilidade de Internet na escola** | Alto | Apresentação salva em arquivo local offline; demonstrações de IA preparadas com capturas de tela e roteiro alternativo em papel. |
-| **Incompatibilidade de Vídeo/Projetor** | Médio | Uso de notebooks próprios da equipe acompanhados de adaptadores (HDMI, VGA e USB-C). |
-| **Tempo Excedido (>30–40 min)** | Alto | Cronometragem rigorosa por bloco entre os integrantes e divisão prévia clara das falas. |
-| **Exposição inadvertida de dados** | Alto | Uso exclusivo de dados fictícios e anonimizados nos exemplos projetados e orientação ativa durante a dinâmica prática. |
+| **Instabilidade de Internet na escola** | Alto | Uso de internet móvel (roteamento via smartphone) pelos integrantes da equipe nos notebooks dos grupos e slides salvos localmente em PDF. |
+| **Estouro do tempo (40 min)** | Alto | Guia rápido com cronometragem rígida por etapa e regra de contingência para encurtar a plenária final caso a dinâmica prática se estenda. |
+| **Heterogeneidade digital entre docentes** | Médio | Formação de grupos mistos com mediação próxima de 1 a 2 integrantes da equipe por grupo para apoiar quem nunca usou a ferramenta. |
+| **Exposição inadvertida de dados** | Alto | Aviso expresso nas fichas impressas e uso exclusivo de cenários fictícios (aula sobre ciclo da água) durante a prática. |
 
 ---
 
@@ -108,90 +110,101 @@ Abaixo estão organizados os materiais necessários para compreender e reaplicar
 
 - **Data:** 20/10/2026
 - **Local:** Escola Estadual Celestino de Campos (horário de ATPC)
-- **Público e Participação:** 32 professores do Ensino Fundamental I, divididos em 2 sessões sequenciais de 30 minutos (16 professores por turma, aproximadamente).
-- **Síntese do ocorrido:** A aplicação ocorreu em formato expositivo com 21 slides e formulários impressos/digitais. A primeira turma foi altamente participativa, trazendo à tona o hábito de usar IA para redigir relatórios de alunos inserindo nomes reais — o que tornou as orientações sobre LGPD e configurações de privacidade do ChatGPT o ponto mais relevante. A segunda turma mostrou-se mais apática e pouco interativa, evidenciando que o formato puramente expositivo limitava a troca horizontal de experiências.
+- **Público e Participação:** 32 professores do Ensino Fundamental I, divididos em 2 sessões sequenciais de 30 minutos (aproximadamente 16 professores por turma), conduzidas pelos 5 integrantes da equipe.
+- **Síntese do ocorrido:** Formato expositivo com 21 slides e formulários aplicados no início e no fim (29 respostas válidas). A primeira turma engajou bastante, revelando o hábito de usar IA para redigir relatórios de alunos inserindo nomes reais — o que destacou a importância das orientações sobre LGPD. A segunda turma mostrou-se mais apática e pouco participativa, evidenciando que o formato puramente expositivo limitava a troca horizontal de experiências.
 
 ---
 
 ## Segunda Aplicação — Registro e Resultados
 
-- **Data ou período:** `[PREENCHER: Ex: 17/11/2026]`
+- **Data:** 17/11/2026
 - **Local/contexto:** E.E. Professora Maria Colevati Rodrigues / Oficina teórico-prática presencial (horário de formação docente)
-- **Público atendido:** Professores do Ensino Fundamental I da rede pública estadual
-- **Número aproximado de participantes:** `[PREENCHER: Ex: 22 participantes presentes]`
-- **Duração efetiva:** `[PREENCHER: Ex: 40 minutos (das 12h20 às 13h00)]`
+- **Público atendido:** Professores do 1º ao 5º ano do Ensino Fundamental I da rede pública estadual
+- **Número de participantes e proporção da equipe:** **12 professores presentes**, organizados em **3 grupos de 4 docentes**, acompanhados pelos **5 integrantes do grupo** (1 a 2 facilitadores mediando cada mesa).
+- **Duração efetiva:** 40 minutos (das 12h20 às 13h00).
 
-### O que Aconteceu e Evidências Coletadas
+### O que Aconteceu, Perfil do Público e Feedback Coletado
 
-Nesta segunda aplicação, substituímos a palestra puramente expositiva por uma **oficina prática dividida em grupos** (5 a 6 professores mediados por um integrante da equipe utilizando o Google Gemini). Inicialmente, os docentes elaboraram um planejamento de aula sem instruções técnicas prévias, o que permitiu observar na prática o uso de *prompts* muito genéricos e a tendência de inserir detalhes específicos demais sobre turmas reais. 
+A segunda aplicação colocou em prática o formato redesenhado com base nas fichas impressas (`LEXIS_materiais_oficina_17-11-2026.pdf`) e notebooks da equipe com Google Gemini.
 
-Após a explicação sobre o modelo estruturado de *prompt* (*Contexto, Objetivo, Estilo, Tom, Público-alvo e Resposta*), LGPD e diretrizes do MEC, os grupos refizeram seus planejamentos com nossa mediação. A comparação direta entre a primeira e a segunda versão gerada pela IA evidenciou um salto claro na qualidade e adequação pedagógica dos planos de aula, gerando engajamento ativo, debate entre os docentes e participação na votação final dos resultados projetados.
+**1. Diferença Geracional e de Letramento Digital:**
+Durante a condução nos 3 grupos, ficou nítida a diferença de idade e familiaridade tecnológica entre as professoras:
+- **Docentes mais velhas / sem contato prévio:** Algumas professoras nunca haviam utilizado inteligência artificial e apresentaram dificuldade inicial até para compreender o que a ferramenta fazia e como interagir com o chat, exigindo acolhimento e explicação passo a passo pelos facilitadores.
+- **Docentes mais jovens / familiarizadas:** Outras professoras já utilizavam ferramentas de IA no cotidiano e executaram a tarefa rapidamente, porém **sem a devida atenção crítica e de segurança** — montando *prompts* muito curtos/genéricos na Etapa 1 e demonstrando o hábito recorrente de inserir dados reais ou identificáveis de alunos e turmas em suas rotinas, sem revisar criticamente as saídas.
 
-`[PREENCHER: Acrescente aqui algum detalhe específico ou imprevisto que tenha ocorrido no dia da segunda aplicação, como problemas de conexão, reações específicas dos professores ou resultados dos gráficos do segundo formulário.]`
+**2. Evolução entre a Atividade 1 (Prompt Livre) e a Atividade 2 (COSTAR-A):**
+Por meio das **Fichas do Facilitador**, observou-se que na Etapa 1 os grupos tenderam a digitar pedidos diretos e pouco contextualizados (omitindo limitações materiais da escola pública e diferentes ritmos de aprendizagem da turma) e aceitaram a primeira resposta sem questionamento profundo. Na Etapa 2, com o preenchimento estruturado da tabela **COSTAR-A**, todos os 3 grupos conseguiram enriquecer significativamente a solicitação, gerando planos de aula de 50 minutos mais detalhados, lúdicos e realistas para o 5º ano.
+
+**3. Síntese do Feedback Verbal (Limitação do Formulário Escrito):**
+Devido ao tempo estrito de 40 minutos (12h20 às 13h00) e ao intenso engajamento dos grupos durante a comparação dos planos de aula, **não houve tempo hábil para aplicar o formulário digital/escrito ao final**, configurando uma limitação na coleta de dados quantitativos desta segunda aplicação. Contudo, realizou-se uma roda de **feedback verbal** nos minutos finais, na qual os relatos convergiram em três pontos principais:
+- **Desmistificação da ferramenta:** As professoras que nunca haviam usado IA relataram alívio e entusiasmo ao perceberem que a ferramenta responde em português claro e pode ajudar a estruturar ideias do zero.
+- **Percepção imediata da melhoria com COSTAR-A:** As docentes que já usavam IA destacaram que não conheciam a técnica de estruturar contexto, público e formato, afirmando que a diferença entre o primeiro e o segundo plano gerado foi "visível na hora".
+- **Alerta sobre privacidade (LGPD):** O lembrete sobre não inserir nomes ou dificuldades reais de alunos gerou forte identificação entre as participantes, que reconheceram a necessidade de anonimizar informações antes de usar qualquer IA.
 
 ---
 
-## Caracterização dos Participantes
-
-Os números abaixo consolidam o público atendido nas duas aplicações (obtidos por contagem presencial da equipe e registros dos formulários de avaliação):
+## Caracterização dos Participantes e Análise de Escalabilidade
 
 | Informação | Primeira aplicação | Segunda aplicação |
 | --- | ---: | ---: |
-| Inscritos (se houve inscrição) | Não aplicável (atividade em horário de ATPC) | Não aplicável (atividade em horário de formação) |
-| Participantes presentes | 32 | `[PREENCHER: N total de presentes]` |
-| Respostas válidas à avaliação | 29 *(baseado nos gráficos coletados)* | `[PREENCHER: N de respostas no formulário final]` |
-| Perfil profissional | Professores do 1º ao 5º ano do Ensino Fundamental I | Professores do 1º ao 5º ano do Ensino Fundamental I |
-| Contexto do público | Escola Estadual Celestino de Campos (rede pública) | E.E. Professora Maria Colevati Rodrigues (rede pública) |
+| Inscritos (se houve inscrição) | Não aplicável (horário de ATPC) | Não aplicável (horário de formação) |
+| Participantes presentes | 32 (2 turmas de ~16) | 12 (3 grupos de 4 docentes) |
+| Integrantes da equipe atuando | 5 | 5 |
+| Respostas válidas ao formulário escrito | 29 | 0 *(coletado apenas feedback verbal por limite de tempo)* |
+| Perfil e diversidade do público | Professores do EF I (rede pública) | Professores do EF I (rede pública), com marcada diversidade etária e de letramento digital |
+
+### Análise de Proporção e Escalabilidade (Professores × Membros do Grupo)
+- **Compatibilidade na Aplicação 2 (12 professores para 5 integrantes):** A proporção de aproximadamente **1 a 2 facilitadores para cada grupo de 4 professores** mostrou-se **ideal** para o formato mão na massa. Como havia professoras sem nenhuma experiência prévia com IA e outras com dúvidas específicas de formulação, essa proximidade permitiu atendimento personalizado sem deixar nenhum grupo ocioso.
+- **Escalabilidade para turmas maiores:** Caso a oficina seja aplicada para turmas maiores (ex.: 25 a 30 professores simultaneamente, como na Aplicação 1), uma equipe de 5 integrantes precisará formar grupos maiores (5 a 6 docentes por integrante, conforme previsto no *Guia Rápido*), o que reduz a mediação individual. Para manter a qualidade com grupos maiores, recomenda-se que os docentes mais familiarizados com tecnologia atuem como "pilotos" do computador em cada mesa, apoiando os colegas com menos experiência sob supervisão do facilitador.
 
 ---
 
-## Evidências e Resultados da Avaliação
-
-Para avaliar a atividade, utilizamos formulários aplicados antes e depois da oficina, além da observação estruturada durante as dinâmicas em grupo:
+## Evidências e Resultados Consolidados
 
 | Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
 | --- | --- | --- | --- |
-| **Diagnosticar preparo inicial e demandas docentes** | Formulário inicial (Aplicação 1: n=29) | A maioria declarou preparo intermediário (níveis 5 e 7 somaram 48,2%). Criação de materiais didáticos e personalização foram apontados como áreas de maior impacto esperado. | Autopercepção subjetiva dos respondentes; não mede domínio técnico real antes da oficina. |
-| **Conscientização sobre privacidade, LGPD e riscos** | Formulário final (Aplicação 1: n=29) e relatos orais | 58,6% apontaram privacidade/segurança de dados e 51,7% apontaram dependência tecnológica como principais preocupações após a oficina. Docentes relataram desconhecer que dados inseridos treinam os modelos. | Mede mudança de percepção imediata, sem acompanhamento posterior para confirmar mudança de hábito em sala. |
-| **Aplicação prática de Engenharia de Prompt** | Observação comparativa dos planos de aula gerados (Aplicação 2) | `[PREENCHER: Ex: Todos os X grupos conseguiram reestruturar seus prompts incluindo contexto, público-alvo e restrições, gerando planos mais alinhados à BNCC e ao nível dos alunos.]` | Análise qualitativa feita pelos facilitadores durante a oficina; não houve rubrica quantitativa padronizada. |
-| **Intenção de adoção crítica na rotina docente** | Formulário final (Aplicação 1: n=29; Aplicação 2: `[PREENCHER: n=X]`) | Na Aplicação 1, 82,8% indicaram intenção de uso recorrente (48,3% semanalmente e 34,5% diariamente). `[PREENCHER: Inserir dado equivalente da Aplicação 2]`. | Intenção declarada ao final da atividade; sujeita a viés de desejabilidade social. |
+| **Diagnóstico de preparo e diversidade de perfil** | Formulário inicial (App 1: n=29) e observação nos grupos (App 2: n=12) | Na App 1, 48,2% declararam preparo intermediário (níveis 5 e 7). Na App 2, constatou-se forte polarização etária entre docentes sem contato prévio com IA e docentes familiarizadas que a usam sem técnica. | Na App 2, a caracterização baseou-se na observação qualitativa dos facilitadores, sem questionário prévio. |
+| **Aplicação da estrutura COSTAR-A** | Fichas de Atividade 1 e 2 e Ficha do Facilitador (App 2: 3 grupos) | Os 3 grupos evoluíram de *prompts* genéricos (Etapa 1) para solicitações contextualizadas com objetivos, público e formato definidos (Etapa 2), melhorando a adequação dos planos de aula. | Avaliação qualitativa feita pelos mediadores durante a dinâmica; ausência de rubrica numérica pós-oficina. |
+| **Conscientização sobre LGPD e revisão crítica** | Formulário final (App 1: n=29) e debate/feedback verbal (App 2: n=12) | Na App 1, 58,6% apontaram privacidade de dados e 51,7% dependência tecnológica como principais preocupações. Na App 2, o debate verbal confirmou que docentes inseriam dados reais por desconhecimento dos riscos. | Mede conscientização imediata ao fim da oficina, sem acompanhamento posterior em sala de aula. |
+| **Receptividade e intenção de uso** | Formulário final (App 1: n=29) e feedback verbal (App 2: n=12) | Na App 1, 82,8% indicaram intenção de uso semanal (48,3%) ou diário (34,5%). Na App 2, o feedback verbal foi amplamente positivo, especialmente pela utilidade prática imediata. | Ausência de dados quantitativos escritos na App 2 devido ao encerramento no limite do horário (13h00). |
 
-*(Nota: Os gráficos detalhados da primeira aplicação encontram-se arquivados no histórico da E4 e os resultados consolidados da segunda aplicação estão disponíveis em `[PREENCHER: link para planilha/PDF com gráficos anonimizados, se houver]`.)*
+*(Nota: Os gráficos detalhados da primeira aplicação encontram-se arquivados no histórico da E4, e os instrumentos completos da segunda aplicação estão reunidos em `LEXIS_materiais_oficina_17-11-2026.pdf`.)*
 
 ---
 
 ## Análise Comparativa das Duas Aplicações
 
-| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| Aspecto | Primeira aplicação (20/10) | Mudança realizada | Segunda aplicação (17/11) | Aprendizado |
 | --- | --- | --- | --- | --- |
-| **Dinâmica e Engajamento** | Formato puramente expositivo (21 slides). Turma 1 engajou bem, mas Turma 2 mostrou-se apática e com pouca interação. | Substituição do modelo palestra por oficina mão na massa em pequenos grupos (5–6 docentes) usando notebooks com Gemini e votação final. | `[PREENCHER: Ex: Maior participação ativa de todos os grupos durante a criação e comparação dos planos de aula.]` | O formato prático horizontal ("aprender fazendo") mostrou-se muito mais eficaz para envolver professores cansados da rotina escolar do que uma exposição teórica. |
-| **Fluidez da Equipe** | Repetição pontual de informações entre integrantes durante as trocas de slides. | Realização de ensaio prévio, delimitação clara das falas por bloco e divisão dos integrantes como mediadores de mesas. | `[PREENCHER: Ex: Apresentação mais fluida, sem repetições e com melhor aproveitamento do tempo.]` | Ensaiar transições e atribuir papéis ativos de mediação evita redundâncias e melhora a gestão do tempo. |
-| **Compreensão de Engenharia de Prompt** | Explicação apenas teórica sobre como escrever boas solicitações. | Exercício comparativo ("antes e depois") aplicando a estrutura de 6 elementos (*Contexto, Objetivo, Estilo, Tom, Público, Resposta*). | `[PREENCHER: Ex: Os docentes visualizaram na tela a diferença imediata na qualidade do plano de aula gerado.]` | Comparar o resultado de um prompt vago com um estruturado no próprio contexto do professor consolida o aprendizado técnico. |
-| **Coleta de Feedback** | 29 respostas coletadas de 32 presentes (alta adesão com apoio de material impresso/QR Code). | Mantida a estratégia de QR Code projetado no telão logo após o encerramento da dinâmica. | `[PREENCHER: X respostas de Y presentes]` | Aplicar a avaliação antes da dispersão da sala garante alta taxa de resposta. |
-
-### Resultados, Limitações e Lições Aprendidas
-
-A análise conjunta das duas aplicações indica que os objetivos centrais do projeto foram alcançados dentro do escopo de uma intervenção curta de formação docente. A principal evidência de êxito foi a transição observada nos relatos e práticas dos professores: muitos já utilizavam IA de forma intuitiva e arriscada (inserindo dados identificáveis de alunos), e passaram a reconhecer a necessidade de anonimização (LGPD), revisão pedagógica crítica e estruturação intencional dos *prompts*.
-
-Entre as **limitações** do projeto, destacam-se:
-1. **Tempo restrito (30 a 40 minutos):** Por ocorrerem dentro de horários rígidos de ATPC/formação escolar, não foi possível aprofundar tópicos como criação de materiais visuais ou adaptação individualizada para educação inclusiva na prática.
-2. **Ausência de acompanhamento longitudinal:** Como as oficinas foram encontros únicos em cada escola, avaliamos a compreensão imediata e a intenção de uso, mas não pudemos verificar se os professores mantiveram as boas práticas de privacidade nas semanas seguintes.
-3. **Dependência de equipamentos próprios:** Para evitar falhas com computadores ou internet das escolas, a equipe precisou levar seus próprios notebooks e rotear internet móvel.
-
-Como **lição aprendida**, a equipe constatou que o sucesso de ações extensionistas com docentes depende de **escuta ativa e horizontalidade**: partir de um problema real do professor (como montar um plano de aula ou relatório) antes de apresentar a teoria transforma a percepção da tecnologia de "ameaça ou obrigação" para uma ferramenta útil sob controle humano.
+| **Metodologia e Engajamento** | Palestra expositiva de 30 min com 21 slides. Turma 1 participou bem, mas Turma 2 ficou apática. | Substituição do formato expositivo por oficina prática em grupos de 4 docentes com notebooks e desafio real de planejamento (Atividades 1 e 2). | Engajamento uniforme e ativo nos 3 grupos, inclusive entre professoras mais velhas que nunca haviam usado IA. | A aprendizagem ativa ("mão na massa") sobre um problema real do professor supera a exposição teórica e vence a apatia. |
+| **Ensino de Engenharia de Prompt** | Apresentação teórica dos conceitos de bom *prompt*. | Introdução da ficha impressa **COSTAR-A** e exercício comparativo ("antes e depois") no Google Gemini. | Os grupos visualizaram na prática o salto de qualidade entre o plano gerado na Etapa 1 e na Etapa 2. | Comparar o resultado antes e depois da estruturação consolida o aprendizado técnico e evidencia a necessidade de contextualização. |
+| **Organização da Equipe** | Trocas de fala durante slides geraram pequenas repetições de conteúdo. | Criação do *Guia Rápido de Condução* minuto a minuto e divisão da equipe como mediadores fixos por mesa (5 alunos para 3 grupos). | Condução fluida, sem repetições e com suporte próximo às dificuldades individuais de cada docente. | Definir papéis claros de mediação e um roteiro cronometrado melhora a entrega da equipe. |
+| **Coleta de Avaliação** | 29 respostas escritas coletadas de 32 presentes. | Mantida a previsão de formulário nos 4 minutos finais do roteiro. | 0 respostas escritas (coletado apenas feedback verbal) devido ao tempo gasto na comparação final. | Em oficinas práticas de 40 min, a discussão tende a se estender; é necessário reservar 5 minutos intocáveis para o formulário. |
 
 ---
 
-## Continuidade e Possibilidades de Evolução
+## Factibilidade, Acertos, Dificuldades e Continuidade
 
-Caso outra equipe dê continuidade a este projeto em edições futuras, recomenda-se **preservar** a estrutura da oficina prática comparativa ("antes e depois" do prompt) e o foco em LGPD/anonimização aplicado a relatórios escolares, adaptando e evoluindo os seguintes pontos:
+### É factível realizar esta atividade no próximo semestre?
+**Sim, é altamente factível e recomendada.** A oficina possui baixo custo operacional (exige apenas impressão de fichas simples e uso de notebooks da própria equipe com internet móvel), demanda apenas 40 minutos — encaixando-se perfeitamente nas reuniões pedagógicas semanais (ATPC) das escolas públicas — e responde a uma demanda urgente e real dos docentes do Ensino Fundamental I.
+
+### Principais Acertos e Dificuldades
+- **Principais Acertos:**
+  1. **Dinâmica comparativa ("Antes e Depois" com COSTAR-A):** Fazer o professor testar primeiro sem técnica e depois com estrutura comprovou o valor da engenharia de prompt sem precisar de jargões complexos.
+  2. **Mediação próxima em pequenos grupos:** Essencial para acolher docentes mais velhos com insegurança digital e, simultaneamente, frear o uso apressado e sem revisão dos mais jovens.
+  3. **Foco em casos reais da rotina escolar (LGPD):** Abordar a anonimização de relatórios de alunos conectou a legislação diretamente à prática diária da escola.
+- **Principais Dificuldades:**
+  1. **Gestão do tempo final (40 min):** O envolvimento dos grupos na comparação dos planejamentos consumiu os minutos finais destinados ao formulário escrito de avaliação.
+  2. **Assimetria de conhecimento prévio:** Equilibrar o ritmo da explicação entre quem nunca abriu uma IA e quem já a usa diariamente exige flexibilidade constante dos mediadores.
+
+### Plano de Evolução para Futuras Equipes
 
 | Evidência ou dificuldade identificada | Melhoria futura sugerida | Prioridade / condição necessária | Como verificar se funcionou |
 | --- | --- | --- | --- |
-| **Tempo curto (30–40 min) limita o aprofundamento prático** | Estruturar a formação em **dois encontros sequenciais** na mesma escola (Encontro 1: Planejamento e Engenharia de Prompt; Encontro 2: Educação Inclusiva, Adaptação de Atividades e LGPD). | Alta / Depende de acordo prévio com a coordenação pedagógica da escola parceira. | Aumento no número de ferramentas/cenários praticados e feedback específico sobre adaptação de atividades. |
-| **Falta de medição do impacto a longo prazo** | Aplicar um breve formulário de acompanhamento (*follow-up*) 30 dias após a oficina via coordenação da escola. | Média / Exige canal de comunicação ativo com a direção ou coordenação escolar. | Taxa de docentes que relatam ter aplicado a estrutura de prompt e anonimizado dados no mês seguinte. |
-| **Dependência de notebooks dos facilitadores** | Realizar a oficina no laboratório de informática da própria escola (quando disponível e testado previamente) para que os docentes pratiquem diretamente em suas contas. | Baixa / Depende da infraestrutura de TI da escola e teste prévio de acesso aos sites de IA. | Número de professores operando a ferramenta autonomamente durante a dinâmica. |
-| **Dúvidas recorrentes sobre o que escrever no prompt** | Criar um **"Cartão de Bolso / Guia Rápido de Prompts para Professores"** impresso (1 folha A5) contendo o esquema dos 6 elementos e 3 exemplos prontos anonimizados para entregar junto com as cartilhas do CERT.br. | Alta / Baixo custo de impressão antes da aplicação. | Receptividade dos docentes e uso do guia como consulta rápida durante a Parte 2 da dinâmica. |
+| **Falta de tempo para o formulário final na Aplicação 2** | Aplicar um **formulário único ultracurto (3 a 4 perguntas)** via QR Code ou folha impressa de meia página nos últimos 5 minutos rigorosos da oficina. | Alta / Depende apenas de disciplina no cronograma pelo cronometrista da equipe. | Taxa de resposta escrita superior a 80% dos participantes presentes. |
+| **Disparidade geracional e de letramento digital** | Formar propositalmente **duplas ou trios mistos** (um docente familiarizado com computador junto a um iniciante) e incluir 1 slide visual rápido mostrando "onde clicar" na interface da IA antes da Etapa 1. | Alta / Realizável na organização inicial da sala (primeiros 3 minutos). | Redução de travamentos iniciais na Etapa 1 registrada na *Ficha do Facilitador*. |
+| **Tempo curto (40 min) para aprofundar revisão crítica e inclusão** | Propor à coordenação da escola **dois encontros de 40 minutos** em semanas seguidas (Encontro 1: Planejamento e COSTAR-A; Encontro 2: Adaptação de atividades inclusivas e LGPD na prática). | Média / Depende de disponibilidade no calendário de ATPC da escola parceira. | Realização do segundo encontro e análise dos materiais adaptados produzidos pelos docentes. |
+| **Ausência de verificação de impacto a longo prazo** | Enviar um questionário rápido de *follow-up* (via e-mail da coordenação escolar) 30 dias após a oficina. | Baixa / Exige contato ativo com a coordenação pedagógica. | Percentual de docentes que relatam manter a anonimização de dados e o uso do COSTAR-A após 1 mês. |
 
 ---
 
@@ -200,5 +213,7 @@ Caso outra equipe dê continuidade a este projeto em edições futuras, recomend
 - **CERT.br / NIC.br.** *Cartilhas de Segurança para a Internet* (Fascículos: Inteligência Artificial; Vazamento de Dados — em parceria com a ANPD; Golpes: Caiu? Veja o que Fazer). Disponível em: <https://cartilhas.cert.br/>.
 - **BRASIL.** *Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de Dados Pessoais — LGPD)*. Disponível em: <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>.
 - **BRASIL. Ministério da Educação (MEC).** Diretrizes e orientações sobre o uso ético e pedagógico da Inteligência Artificial na Educação Básica.
-- **Referência de Engenharia de Prompt utilizada na dinâmica:** Artigo disponível em arXiv: <https://arxiv.org/abs/2510.12637>.
-- **Material Complementar do Projeto:** Documento `IA na Prática Docente - EX071.pdf` (disponível neste diretório).
+- **Referência de Engenharia de Prompt (COSTAR):** Artigo científico disponível em arXiv: <https://arxiv.org/abs/2510.12637>.
+- **Materiais Produzidos pela Equipe:**
+  - `LEXIS_materiais_oficina_17-11-2026.pdf` — Caderno com Atividades 1 e 2, Ficha do Facilitador e Guia Rápido de Condução (neste diretório).
+  - `IA na Prática Docente - EX071.pdf` — Documentação complementar do projeto (neste diretório).
