@@ -39,8 +39,7 @@ Nesse contexto, o problema central do projeto é: **Como capacitar professores c
 Professores do 1º ao 5º ano do Ensino Fundamental da rede pública estadual, atendidos presencialmente durante horários coletivos de formação docente (ATPC). A atividade foi estruturada para **não exigir conhecimentos prévios** em computação ou IA.
 
 ### Escolas Parceiras (Contatos Institucionais para Continuidade)
-- **Aplicação 1:** Escola Estadual Celestino de Campos — Rede Pública Estadual (Contato institucional: telefone público da secretaria da escola: (19) 3227-3088 / (19) 99253-7824 e
-e-mail institucional: E018600A@EDUCACAO.SP.GOV.BR)
+- **Aplicação 1:** Escola Estadual Celestino de Campos — Rede Pública Estadual (Contato institucional: telefone público da secretaria da escola: (19) 3227-3088 / (19) 99253-7824 e e-mail institucional: E018600A@EDUCACAO.SP.GOV.BR)
 - **Aplicação 2:** E.E. Professora Maria Colevati Rodrigues — Rede Pública Estadual (Contato institucional: telefone público da secretaria da escola: (19) 3289-4373 / (19) 99539-8155 e e-mail institucional: E907364A@EDUCACAO.SP.GOV.BR)
 
 ---
@@ -99,7 +98,7 @@ Todos os instrumentos desenvolvidos para a execução e replicação da oficina 
 ## Matriz de Riscos e Contingências
 
 | Risco Detectado | Impacto | Estratégia de Mitigação Aplicada |
-| :--- | :--- | :--- |
+| :--- | --- | --- |
 | **Instabilidade de Internet na escola** | Alto | Uso de internet móvel (roteamento via smartphone) pelos integrantes da equipe nos notebooks dos grupos e slides salvos localmente em PDF. |
 | **Estouro do tempo (40 min)** | Alto | Guia rápido com cronometragem rígida por etapa e regra de contingência para encurtar a plenária final caso a dinâmica prática se estenda. |
 | **Heterogeneidade digital entre docentes** | Médio | Formação de grupos mistos com mediação próxima de 1 a 2 integrantes da equipe por grupo para apoiar quem nunca usou a ferramenta. |
@@ -168,6 +167,29 @@ Devido ao tempo estrito de 40 minutos (12h20 às 13h00) e ao intenso engajamento
 | **Aplicação da estrutura COSTAR-A** | Fichas de Atividade 1 e 2 e Ficha do Facilitador (App 2: 3 grupos) | Os 3 grupos evoluíram de *prompts* genéricos (Etapa 1) para solicitações contextualizadas com objetivos, público e formato definidos (Etapa 2), melhorando a adequação dos planos de aula. | Avaliação qualitativa feita pelos mediadores durante a dinâmica; ausência de rubrica numérica pós-oficina. |
 | **Conscientização sobre LGPD e revisão crítica** | Formulário final (App 1: n=29) e debate/feedback verbal (App 2: n=12) | Na App 1, 58,6% apontaram privacidade de dados e 51,7% dependência tecnológica como principais preocupações. Na App 2, o debate verbal confirmou que docentes inseriam dados reais por desconhecimento dos riscos. | Mede conscientização imediata ao fim da oficina, sem acompanhamento posterior em sala de aula. |
 | **Receptividade e intenção de uso** | Formulário final (App 1: n=29) e feedback verbal (App 2: n=12) | Na App 1, 82,8% indicaram intenção de uso semanal (48,3%) ou diário (34,5%). Na App 2, o feedback verbal foi amplamente positivo, especialmente pela utilidade prática imediata. | Ausência de dados quantitativos escritos na App 2 devido ao encerramento no limite do horário (13h00). |
+
+### Observação Estruturada dos Facilitadores (Comparação Etapa 1 vs. Etapa 2 — Aplicação 2)
+
+Durante a dinâmica nos 3 grupos (12 professores acompanhados pelos 5 facilitadores), a equipe observou a evolução dos *prompts* e da postura crítica dos docentes entre a tentativa livre (Etapa 1) e a tentativa guiada pelo modelo COSTAR-A (Etapa 2):
+
+| Aspecto observado (Ficha do Facilitador) | Etapa 1 (Prompt Livre) | Etapa 2 (Com COSTAR-A) | Síntese do que foi observado nos 3 grupos |
+| --- | :---: | :---: | --- |
+| **Contexto da turma/escola foi informado?** | Não / Parcial | Sim | Na Etapa 1, os grupos pediram apenas um plano genérico; na Etapa 2, incluíram a realidade da escola pública. |
+| **Ano escolar, idade ou público foram especificados?** | Parcial | Sim | Passaram a detalhar o perfil e a faixa etária do 5º ano do Ensino Fundamental I. |
+| **Objetivo de aprendizagem ficou claro?** | Parcial | Sim | Explicitaram o que os alunos deveriam compreender sobre o ciclo da água ao final da aula. |
+| **Duração e sequência/tempo das etapas foram definidos?** | Não / Parcial | Sim | Estruturaram a divisão dos 50 minutos entre introdução, atividade prática e fechamento. |
+| **Recursos e limitações reais da escola foram considerados?** | Não | Sim | Adaptaram as sugestões para materiais acessíveis na escola pública, evitando recursos inviáveis. |
+| **Diferentes ritmos/necessidades de aprendizagem foram considerados?** | Não | Parcial / Sim | Com a mediação dos facilitadores, passaram a pedir adaptações para alunos com diferentes ritmos. |
+| **Participação ativa dos alunos foi prevista?** | Parcial | Sim | Incluíram dinâmicas práticas e experimentais em vez de apenas aula expositiva. |
+| **Houve estratégia de avaliação da aprendizagem?** | Não / Parcial | Sim | Solicitaram formas concretas de verificar se a turma compreendeu o conteúdo. |
+| **O grupo revisou/verificou a resposta da IA?** | Não | Sim | Na Etapa 2, leram o plano criticamente para checar se as atividades eram viáveis na prática. |
+| **O grupo aceitou a primeira resposta sem questionar?** | Sim | Não / Em parte | Na Etapa 1 aceitaram a primeira saída; na Etapa 2 discutiram ajustes e refinaram o resultado. |
+
+#### Síntese das Anotações Qualitativas dos Facilitadores
+- **Dificuldade ou dúvida mais frequente:** Docentes sem contato prévio tiveram dificuldade inicial para entender como formular perguntas à IA; docentes já familiarizadas tendiam a escrever *prompts* curtos demais ou inserir detalhes reais de suas turmas sem anonimização.
+- **Estratégia interessante utilizada pelos grupos:** Troca de experiências entre professoras mais jovens (que operavam a interface com facilidade) e professoras mais experientes (que traziam o olhar pedagógico sobre o que funciona em sala de aula).
+- **Mudança mais perceptível entre os dois planejamentos:** O salto de um roteiro genérico e superficial (Etapa 1) para um plano de aula de 50 minutos estruturado, contextualizado e aplicável à realidade do 5º ano (Etapa 2).
+- **Ponto que ainda exige revisão humana:** Verificação rigorosa dos conceitos científicos sugeridos pela IA e adequação final da linguagem às especificidades de cada turma.
 
 *(Nota: Os gráficos detalhados da primeira aplicação encontram-se arquivados no histórico da E4, e os instrumentos completos da segunda aplicação estão reunidos em `LEXIS_materiais_oficina_17-11-2026.pdf`.)*
 
