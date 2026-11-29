@@ -39,8 +39,9 @@ Nesse contexto, o problema central do projeto é: **Como capacitar professores c
 Professores do 1º ao 5º ano do Ensino Fundamental da rede pública estadual, atendidos presencialmente durante horários coletivos de formação docente (ATPC). A atividade foi estruturada para **não exigir conhecimentos prévios** em computação ou IA.
 
 ### Escolas Parceiras (Contatos Institucionais para Continuidade)
-- **Aplicação 1:** Escola Estadual Celestino de Campos — Rede Pública Estadual (Contato institucional: `[PREENCHER: e-mail institucional ou telefone público da secretaria da escola]`)
-- **Aplicação 2:** E.E. Professora Maria Colevati Rodrigues — Rede Pública Estadual (Contato institucional: `[PREENCHER: e-mail institucional ou telefone público da secretaria da escola]`)
+- **Aplicação 1:** Escola Estadual Celestino de Campos — Rede Pública Estadual (Contato institucional: telefone público da secretaria da escola: (19) 3227-3088 / (19) 99253-7824 e
+e-mail institucional: E018600A@EDUCACAO.SP.GOV.BR)
+- **Aplicação 2:** E.E. Professora Maria Colevati Rodrigues — Rede Pública Estadual (Contato institucional: telefone público da secretaria da escola: (19) 3289-4373 / (19) 99539-8155 e e-mail institucional: E907364A@EDUCACAO.SP.GOV.BR)
 
 ---
 
