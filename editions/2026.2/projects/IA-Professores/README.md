@@ -64,7 +64,7 @@ A versão final consolidada da oficina foi estruturada para ser aplicada em **40
 
 ### Preparação e Alternativas Técnicas
 - **Equipamentos necessários:** Projetor/telão para slides; 1 notebook por grupo (levados pelos facilitadores) com acesso ao Google Gemini e internet móvel roteada pela equipe (para não depender do Wi-Fi escolar).
-- **Materiais impressos:** Fichas da *Atividade 1*, *Atividade 2 (COSTAR-A)*, *Ficha do Facilitador* (disponíveis em `LEXIS_materiais_oficina_17-11-2026.pdf`) e cartilhas educativas impressas do CERT.br.
+- **Materiais impressos:** Fichas da *Atividade 1*, *Atividade 2 (COSTAR-A)*, *Ficha do Facilitador* (disponíveis em [LEXIS_materiais_oficina_17-11-2026.pdf](https://github.com/user-attachments/files/35630074/LEXIS_materiais_oficina_17-11-2026.pdf)) e cartilhas educativas impressas do CERT.br.
 - **Alternativa sem Internet:** Slides em PDF offline e realização das fichas de construção de *prompts* de forma manuscrita em grupo, analisando exemplos pré-impressos de respostas da IA.
 
 ### Roteiro Detalhado da Oficina (40 Minutos)
@@ -87,11 +87,13 @@ Todos os instrumentos desenvolvidos para a execução e replicação da oficina 
 
 | Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
 | --- | --- | --- | --- |
-| **Caderno de Materiais da Oficina (Fichas + Guia)** | Contém as 4 peças operacionais da oficina: **Atividade 1** (Desafio Inicial), **Atividade 2** (Tabela COSTAR-A), **Ficha do Facilitador** (rubrica de observação de 10 itens) e **Guia Rápido de Condução** (roteiro minuto a minuto). | `LEXIS_materiais_oficina_17-11-2026.pdf` *(nesta pasta)* | Imprimir 1 cópia das Atividades 1 e 2 por grupo de professores e 1 Ficha do Facilitador por membro da equipe. |
+| **Caderno de Materiais da Oficina (Fichas + Guia)** | Contém as 4 peças operacionais da oficina: **Atividade 1** (Desafio Inicial), **Atividade 2** (Tabela COSTAR-A), **Ficha do Facilitador** (rubrica de observação de 10 itens) e **Guia Rápido de Condução** (roteiro minuto a minuto). | [LEXIS_materiais_oficina_17-11-2026.pdf](https://github.com/user-attachments/files/35630095/LEXIS_materiais_oficina_17-11-2026.pdf)
+ *(nesta pasta)* | Imprimir 1 cópia das Atividades 1 e 2 por grupo de professores e 1 Ficha do Facilitador por membro da equipe. |
 | **Slides da Apresentação Final** | Apoio visual com conceitos de IA, esquema visual do COSTAR-A, exemplos de anonimização e dicas de configuração de privacidade. |[LEXIS – Oficina com professores IA e planejamento de aula (COSTAR-A).pdf](https://github.com/user-attachments/files/35629957/LEXIS.Oficina.com.professores.IA.e.planejamento.de.aula.COSTAR-A.pdf) | Projetor/telão e computador. Salvar versão em PDF para uso offline. |
 | **Cartilhas Educativas CERT.br** | Material de apoio impresso distribuído aos docentes no encerramento para consulta e uso pedagógico em sala de aula. | [Cartilhas CERT.br](https://cartilhas.cert.br/) *(Fascículos: Inteligência Artificial; Vazamento de Dados; Golpes)* | Imprimir cópias físicas previamente ou disponibilizar o link aos professores. |
 | **Formulários de Diagnóstico e Avaliação** | Questionários pré e pós-oficina para mapear familiaridade inicial, percepção de riscos e intenção de uso. | [Formulário Inicial](https://docs.google.com/forms/d/e/1FAIpQLSfVxa5vaCESgtoOpHu1qVy7ppFUPwYMAPYR74qyj-NAXzg3Sw/viewform) / [Formulário Final](https://docs.google.com/forms/d/e/1FAIpQLSdOLP4RHm1jl69yq5PMJLT6RHlmJQW_xLo-HCWvjSAGRpXa1w/viewform) | Duplicar os formulários antes da aplicação; recomenda-se reservar 5 minutos dedicados ao final para garantir o preenchimento. |
-| **Documentação Base do Projeto** | Relatório técnico complementar da atividade extensionista. | `IA na Prática Docente - EX071.pdf` *(nesta pasta)* | Leitura de referência para futuras equipes. |
+| **Documentação Base do Projeto** | Relatório técnico complementar da atividade extensionista. | [LEXIS_materiais_oficina_17-11-2026.pdf](https://github.com/user-attachments/files/35630104/LEXIS_materiais_oficina_17-11-2026.pdf)
+ *(nesta pasta)* | Leitura de referência para futuras equipes. |
 
 ### Entrega e Detalhamento dos Materiais Impressos (CERT.br e Caderno LEXIS)
 
@@ -107,7 +109,8 @@ Foram entregues cópias físicas dos fascículos oficiais sobre segurança digit
 
 
 #### 2. Caderno de Atividades e Roteiro Autoavaliativo (Material Próprio LEXIS)
-Além das cartilhas institucionais, cada grupo recebeu o caderno impresso elaborado pela equipe (`LEXIS_materiais_oficina_17-11-2026.pdf`), projetado para servir simultaneamente como **guia/roteiro passo a passo** da oficina e como **instrumento de reflexão e autoavaliação** da prática docente:
+Além das cartilhas institucionais, cada grupo recebeu o caderno impresso elaborado pela equipe ([LEXIS_materiais_oficina_17-11-2026.pdf](https://github.com/user-attachments/files/35630127/LEXIS_materiais_oficina_17-11-2026.pdf)
+), projetado para servir simultaneamente como **guia/roteiro passo a passo** da oficina e como **instrumento de reflexão e autoavaliação** da prática docente:
 
 - **Atividade 1 — Desafio Inicial (Guia da Etapa 1):** Apresenta a missão (*planejamento de aula de Ciências sobre o ciclo da água para o 5º ano*), os requisitos obrigatórios (50 minutos, participação ativa e avaliação) e um roteiro de 5 passos para construção livre do *prompt*, encerrando com **perguntas norteadoras para discussão** (*"O que foi mais difícil ao solicitar o planejamento?"*, *"A resposta do Gemini atendeu às necessidades da turma?"*, *"O que vocês precisaram ajustar ou complementar?"*).
 
@@ -161,7 +164,8 @@ Além das cartilhas institucionais, cada grupo recebeu o caderno impresso elabor
 
 ### O que Aconteceu, Perfil do Público e Feedback Coletado
 
-A segunda aplicação colocou em prática o formato redesenhado com base nas fichas impressas (`LEXIS_materiais_oficina_17-11-2026.pdf`) e notebooks da equipe com Google Gemini.
+A segunda aplicação colocou em prática o formato redesenhado com base nas fichas impressas ([LEXIS_materiais_oficina_17-11-2026.pdf](https://github.com/user-attachments/files/35630149/LEXIS_materiais_oficina_17-11-2026.pdf)
+) e notebooks da equipe com Google Gemini.
 
 **1. Diferença Geracional e de Letramento Digital:**
 Durante a condução nos 3 grupos, ficou nítida a diferença de idade e familiaridade tecnológica entre as professoras:
@@ -274,5 +278,8 @@ Durante a dinâmica nos 3 grupos (12 professores acompanhados pelos 5 facilitado
 - **BRASIL. Ministério da Educação (MEC).** Diretrizes e orientações sobre o uso ético e pedagógico da Inteligência Artificial na Educação Básica.
 - **Referência de Engenharia de Prompt (COSTAR):** Artigo científico disponível em arXiv: <https://arxiv.org/abs/2510.12637>.
 - **Materiais Produzidos pela Equipe:**
-  - `LEXIS_materiais_oficina_17-11-2026.pdf` — Caderno com Atividades 1 e 2, Ficha do Facilitador e Guia Rápido de Condução (neste diretório).
+  - [LEXIS_materiais_oficina_17-11-2026.pdf](https://github.com/user-attachments/files/35630220/LEXIS_materiais_oficina_17-11-2026.pdf)
+ — Caderno com Atividades 1 e 2, Ficha do Facilitador e Guia Rápido de Condução (neste diretório).
   - `IA na Prática Docente - EX071.pdf` — Documentação complementar do projeto (neste diretório).
+  - Slides utilizadas na segunda oficina: [LEXIS.Oficina.com.professores.IA.e.planejamento.de.aula.COSTAR-A.pdf](https://github.com/user-attachments/files/35630200/LEXIS.Oficina.com.professores.IA.e.planejamento.de.aula.COSTAR-A.pdf)
+
