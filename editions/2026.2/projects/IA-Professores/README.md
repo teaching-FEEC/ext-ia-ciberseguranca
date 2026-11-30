@@ -93,6 +93,42 @@ Todos os instrumentos desenvolvidos para a execução e replicação da oficina 
 | **Formulários de Diagnóstico e Avaliação** | Questionários pré e pós-oficina para mapear familiaridade inicial, percepção de riscos e intenção de uso. | [Formulário Inicial](https://docs.google.com/forms/d/e/1FAIpQLSfVxa5vaCESgtoOpHu1qVy7ppFUPwYMAPYR74qyj-NAXzg3Sw/viewform) / [Formulário Final](https://docs.google.com/forms/d/e/1FAIpQLSdOLP4RHm1jl69yq5PMJLT6RHlmJQW_xLo-HCWvjSAGRpXa1w/viewform) | Duplicar os formulários antes da aplicação; recomenda-se reservar 5 minutos dedicados ao final para garantir o preenchimento. |
 | **Documentação Base do Projeto** | Relatório técnico complementar da atividade extensionista. | `IA na Prática Docente - EX071.pdf` *(nesta pasta)* | Leitura de referência para futuras equipes. |
 
+### Entrega e Detalhamento dos Materiais Impressos (CERT.br e Caderno LEXIS)
+
+Para garantir autonomia aos docentes durante a dinâmica e continuidade do aprendizado após o término da oficina, a equipe preparou e entregou presencialmente dois conjuntos de materiais físicos:
+
+#### 1. Cartilhas Educativas do CERT.br / NIC.br
+Foram entregues cópias físicas dos fascículos oficiais sobre segurança digital para apoiar os professores tanto no uso pessoal quanto na orientação cidadã dos estudantes em sala de aula:
+- ***Inteligência Artificial:*** Explica o funcionamento básico, vieses e cuidados no uso cotidiano de ferramentas generativas.
+- ***Vazamento de Dados (em parceria com a ANPD):*** Orienta sobre proteção de dados pessoais, riscos de exposição e boas práticas alinhadas à LGPD.
+- ***Golpes: Caiu? Veja o que Fazer:*** Guia rápido de prevenção e reação a fraudes digitais no ambiente escolar e pessoal.
+
+<img width="3893" height="4503" alt="IMG_5676" src="https://github.com/user-attachments/assets/e2a28a35-4965-4263-bb6e-63923e32d65f" />
+
+
+#### 2. Caderno de Atividades e Roteiro Autoavaliativo (Material Próprio LEXIS)
+Além das cartilhas institucionais, cada grupo recebeu o caderno impresso elaborado pela equipe (`LEXIS_materiais_oficina_17-11-2026.pdf`), projetado para servir simultaneamente como **guia/roteiro passo a passo** da oficina e como **instrumento de reflexão e autoavaliação** da prática docente:
+
+- **Atividade 1 — Desafio Inicial (Guia da Etapa 1):** Apresenta a missão (*planejamento de aula de Ciências sobre o ciclo da água para o 5º ano*), os requisitos obrigatórios (50 minutos, participação ativa e avaliação) e um roteiro de 5 passos para construção livre do *prompt*, encerrando com **perguntas norteadoras para discussão** (*"O que foi mais difícil ao solicitar o planejamento?"*, *"A resposta do Gemini atendeu às necessidades da turma?"*, *"O que vocês precisaram ajustar ou complementar?"*).
+
+<img width="3193" height="4775" alt="IMG_5675" src="https://github.com/user-attachments/assets/f34fc29b-79e4-4097-90f7-4c48ba7cd8c4" />
+
+
+- **Atividade 2 — Aprimorando o Prompt com COSTAR-A:** Introduz os 6 elementos estruturantes (*Contexto, Objetivo, Estilo, Tom, Audiência e Resposta*), dicas complementares de restrições e o passo a passo para reconstruir o plano de aula de forma contextualizada.
+
+<img width="2841" height="3901" alt="IMG_5677" src="https://github.com/user-attachments/assets/e339e759-0aa7-45f4-91aa-de4b5a36845a" />
+
+
+- **Checklist de Qualidade e Perguntas Autoavaliativas:** Ao final da atividade prática, o material oferece um **checklist reflexivo com 8 critérios** para que os próprios professores auditem criticamente a resposta gerada pela IA (verificando adequação ao 5º ano, disponibilidade real de materiais na escola, diversidade de ritmos de aprendizagem, correção científica e revisão humana), seguido de **perguntas autoavaliativas comparativas** (*"O segundo planejamento ficou mais adequado? O que melhorou? O que ainda precisaria ser corrigido ou adaptado pelo professor?"*).
+
+<img width="2852" height="4092" alt="IMG_5678" src="https://github.com/user-attachments/assets/55f98542-fd8a-4f76-bbf8-f6d0134d12dd" />
+
+
+- **Ficha de Avaliação e Observação (Para a Equipe Facilitadora):** Instrumento padronizado com 10 indicadores comparativos (Etapa 1 vs. Etapa 2) e campos de anotações qualitativas para registrar a evolução dos grupos sem transformar a dinâmica em prova.
+
+<img width="2921" height="4084" alt="IMG_5679" src="https://github.com/user-attachments/assets/1b8be232-fd5c-4ac5-81a4-080c5a2794b0" />
+
+
 ---
 
 ## Matriz de Riscos e Contingências
