@@ -1,6 +1,8 @@
 # Inteligência Artificial Sem Mistério, Internet Sem Cilada
 
-## Equipe
+## Documentação Final da Atividade
+
+### Equipe
 
 | Nome | RA | Curso |
 | --- | --- | --- |
@@ -10,202 +12,285 @@
 | `Rayssa Moreno Silva Aguiar` | `239313` | `Engenharia Elétrica` |
 | `Camila Parizoto` | `301291` | `Engenharia Elétrica` |
 
-## Proposta
+### Proposta
 
-O projeto propõe uma oficina presencial de literacia digital e cibersegurança voltada ao público 60+, com foco na identificação e prevenção de golpes digitais potencializados pelo uso de Inteligência Artificial. A atividade combinará explicações breves com dinâmicas práticas nas quais os participantes deverão analisar situações, identificar sinais de alerta e decidir como agir diante de possíveis tentativas de fraude.
-Durante a oficina, serão apresentados exemplos de conteúdos reais e gerados por IA, incluindo áudios que simulam a voz de uma pessoa conhecida, com o objetivo de demonstrar que elementos como voz, imagem, nome ou outras informações pessoais, isoladamente, não são suficientes para confirmar a identidade de alguém no ambiente digital.
-A partir das dinâmicas, pretende-se construir junto aos participantes uma estratégia simples de verificação (“Parou → Confirmou → Pago”) incentivando-os a interromper decisões impulsivas, confirmar pedidos por um segundo meio confiável e somente então realizar pagamentos ou compartilhar informações. Ao final, os participantes também serão incentivados a estabelecer estratégias adicionais de confirmação de identidade.
+O projeto propõe uma oficina presencial de literacia digital e cibersegurança voltada ao público 60+, com foco na identificação e prevenção de golpes digitais potencializados pelo uso de Inteligência Artificial. A atividade combina explicações breves com dinâmicas práticas nas quais os participantes analisam situações, identificam sinais de alerta e decidem como agir diante de possíveis tentativas de fraude.
 
-## Problema e Contexto
+Durante a oficina, são apresentados exemplos de conteúdos reais e gerados por IA, incluindo áudios que simulam a voz de uma pessoa conhecida, com o objetivo de demonstrar que elementos como voz, imagem, nome ou outras informações pessoais, isoladamente, não são suficientes para confirmar a identidade de alguém no ambiente digital.
+
+A partir das dinâmicas, constrói-se junto aos participantes uma estratégia simples de verificação (“Parou → Confirmou → Pagou”), incentivando-os a interromper decisões impulsivas, confirmar pedidos por um segundo meio confiável e somente então realizar pagamentos ou compartilhar informações. Ao final, os participantes também são incentivados a estabelecer estratégias adicionais de confirmação de identidade.
+
+### Problema e Contexto
 
 A evolução recente das ferramentas de Inteligência Artificial generativa tornou mais acessível a produção de conteúdos sintéticos, incluindo textos, imagens, vídeos e áudios capazes de imitar características de pessoas reais. No contexto de fraudes digitais, esses recursos podem ser utilizados para tornar tentativas de engenharia social mais convincentes, por exemplo por meio da simulação da voz ou da identidade de familiares.
-Para o público 60+, o problema é especialmente relevante diante da rápida transformação dos mecanismos utilizados em fraudes digitais. Estratégias de identificação baseadas apenas em características que anteriormente poderiam transmitir confiança (como reconhecer uma voz, fotografia, nome ou informações pessoais) podem se tornar insuficientes diante de conteúdos manipulados ou gerados por IA.
+
+Para o público 60+, o problema é especialmente relevante diante da rápida transformação dos mecanismos utilizados em fraudes digitais. Estratégias de identificação baseadas apenas em características que anteriormente poderiam transmitir confiança (como reconhecer uma voz, uma fotografia, um nome ou informações pessoais) podem se tornar insuficientes diante de conteúdos manipulados ou gerados por IA.
+
 Dessa forma, o projeto não busca apenas apresentar exemplos de golpes, mas desenvolver estratégias práticas de verificação que continuem úteis mesmo quando uma tentativa de fraude aparenta ser legítima. O foco passa da pergunta “consigo perceber que isso é falso?” para “consigo tomar uma decisão segura mesmo quando não tenho certeza se é falso ou verdadeiro?”.
 
-## Público
+### Público
 
 O público-alvo da atividade são pessoas 60+. A escolha está relacionada à necessidade de desenvolver estratégias de segurança que acompanhem formas recentes de fraude digital, incluindo aquelas potencializadas por ferramentas de Inteligência Artificial.
-A proposta não pressupõe um mesmo nível de familiaridade tecnológica entre todos os participantes. Durante a primeira aplicação, o grupo pretende observar também quais experiências, dificuldades e estratégias de proteção já fazem parte do cotidiano desse público.
-A escolha também foi motivada por experiências próximas aos integrantes do grupo, que conhecem familiares ou outras pessoas dessa faixa etária que já vivenciaram golpes ou tentativas de fraude digital. Essas experiências contribuíram para a escolha do problema, mas não foram utilizadas como generalização sobre todo o público 60+.
 
-## Objetivos
+A proposta não pressupõe um mesmo nível de familiaridade tecnológica entre todos os participantes. Em vez disso, parte de situações próximas do cotidiano — mensagens, ligações, comunicações de condomínio, serviços bancários e serviços públicos — para construir recomendações que sejam aplicáveis independentemente do repertório digital de cada pessoa.
 
-### Objetivo Geral
+A escolha também foi motivada por experiências próximas aos integrantes do grupo, que conhecem familiares ou outras pessoas dessa faixa etária que já vivenciaram golpes ou tentativas de fraude digital. Essas experiências contribuíram para a escolha do problema, mas não foram utilizadas como generalização sobre todo o público 60+. As duas aplicações ocorreram com participantes majoritariamente ligados ao programa UniversIDADE e a funcionários, ex-funcionários e aposentados da Unicamp.
+
+### Objetivos
+
+**Objetivo Geral**
 
 Desenvolver, junto ao público 60+, estratégias práticas para analisar situações potencialmente fraudulentas no ambiente digital e tomar decisões mais seguras diante de tentativas de golpe, inclusive quando forem utilizados conteúdos produzidos ou manipulados por Inteligência Artificial.
 
-### Objetivos Específicos
+**Objetivos Específicos**
 
 - Reconhecer sinais de alerta presentes em situações de possíveis golpes e fraudes digitais.
 - Compreender que voz, imagem, nome e outras informações pessoais, isoladamente, não são suficientes para confirmar a identidade de alguém.
 - Aplicar estratégias de verificação antes de realizar pagamentos, fornecer informações ou atender solicitações suspeitas.
 - Utilizar a estratégia “Parou → Confirmou → Pagou” como procedimento diante de solicitações financeiras ou situações de incerteza.
 - Conhecer formas alternativas de confirmação de identidade, como contato por um segundo canal confiável e o estabelecimento prévio de uma palavra ou frase de segurança com familiares.
+- Reconhecer indicadores reais de segurança em serviços digitais, como o protocolo HTTPS e o cadeado do navegador, entender seus limites e saber verificar a reputação de sites.
 - Comparar diferentes possibilidades de ação diante de situações ambíguas e justificar qual decisão oferece maior segurança.
 
-## Experiência
+### Experiência
 
-Pretendemos mostrar um áudio real, e um áudio gerado por IA, a ideia é mostrar como é fácil gerar mídias falsas hoje com a evolução das IAs. Uma das ideias é criar um áudio com a voz de um dos monitores, de modo que eles consigam comparar com a voz da pessoa no dia e de um áudio em tempo real.
-Mostrar que, se foi fácil gerar um áudio alternativo com uma voz real, também seria fácil gerar áudios e outras mídias de pessoas conhecidas com o intuito de aplicar golpes, por isso queremos mostrar que não é possível confiar mais só nas fotos e áudios.
-A ideia é que eles vejam o quão poderosas são as ferramentas de IA hoje para o contexto dos golpes e se perguntem: então, o que devemos fazer?
-Cada um deles vai fazer as suas próprias suposições sobre o que é suspeito e o que não é, o que parece real e o que não parece, quais ações deveriam tomar em cada situação.
-É possível que eles façam suposições erradas. Poderão achar que uma situação hipotética de golpe seria real, ou o contrário; podem não encontrar pistas suspeitas, ou o contrário; etc.
-Eles precisarão sempre se perguntar o que parece real, o que parece suspeito, se é uma decisão inteligente ir por um caminho X, ou é melhor ir por um caminho Y.
-Dessa forma, estamos promovendo uma oficina dinâmica, que não se limita somente a soltar informações para os participantes para que eles entendam sozinhos. Estamos promovendo uma atividade que os estimula a pensar, terem ideias (que podem estar erradas, mas também podem estar certas), fazer paralelos com situações que eles já vivenciaram, trocar experiências com outros participantes, etc. Tudo isso, com exemplos do mundo real, para que tudo isso seja algo palpável, que eles consigam enxergar acontecendo no seu dia a dia.
-Com essa dinâmica em grupo, os participantes podem interagir e discutir as situações detalhadamente, apresentando seus pontos de vista e compartilhando suas experiências a respeito. Os participantes terão a possibilidade de expor e compartilhar situações vivenciadas, de modo a contribuir para as respostas em grupo de cada situação apresentada.
+A oficina começa com a demonstração de um áudio real e de um áudio gerado por IA, mostrando como é fácil produzir mídias falsas hoje. A partir do áudio com a voz de um dos monitores, fica evidente que, se é fácil gerar uma voz real, também é fácil gerar áudios e outras mídias de pessoas conhecidas para aplicar golpes — ou seja, não se pode mais confiar apenas em fotos, áudios e nomes.
 
-Pensamos na seguinte dinâmica:
+A partir dessa provocação (“então, o que devemos fazer?”), os participantes são convidados a assumir suas próprias suposições sobre o que parece suspeito, o que parece legítimo e quais decisões deveriam tomar em cada situação. É esperado (e desejável) que surjam suposições erradas: achar que uma situação hipotética de golpe é real, ou o contrário; não encontrar pistas suspeitas, ou encontrar pistas onde não há. Esse é o ponto de partida da discussão.
 
-1. Momento revelação: mostrar áudios reais e, em seguida, áudios alterados. Começar com humor para prender a atenção e virar a chave.
-2. Da brincadeira para o golpe: Entrar no contexto dos golpes.
-3. Golpe ou verdade? Mostramos situações hipotéticas e pediremos para dizerem se acham que é uma situação de golpe ou uma situação legítima. A dificuldade irá aumentando conforme a oficina acontece.
-4. Acha as pistas: Mostramos uma conversa falsa e pedimos para encontrarem pistas suspeitas.
-5. O que você faria?: Mudamos a pergunta, ao invés de perguntar se é falso ou verdadeiro, perguntamos que decisão eles tomariam.
-6. Propor uma regra para levar para casa: "PAROU -> CONFIRMOU -> PAGOU"
-7. Propor uma frase ou palavra de segurança secreta para eles terem com seus familiares, pois informações como nomes, datas de nascimento e endereços não bastam mais.
-8. Desafio final: Mostramos um golpe bem feito, com vários elementos, e comparamos a reação inicial com a reação final.
+A oficina se apoia em uma sequência de dinâmicas:
 
-### Roteiro da Atividade
+1. **Momento revelação:** mostrar áudios reais e, em seguida, áudios alterados, começando com um tom leve para prender a atenção.
+2. **Da brincadeira para o golpe:** entrar no contexto dos golpes e de suas consequências.
+3. **Golpe ou verdade?:** situações hipotéticas de dificuldade crescente, em que os participantes classificam e justificam se se trata de golpe ou de situação legítima.
+4. **Ache as pistas:** análise de uma conversa simulada para localizar elementos suspeitos.
+5. **O que você faria?:** em vez de julgar se é falso ou verdadeiro, os participantes decidem e justificam como agiriam.
+6. **Regra para levar para casa:** construção coletiva do “Parou → Confirmou → Pagou”.
+7. **Palavra de segurança:** proposta de uma frase ou palavra secreta entre familiares, já que nomes, datas de nascimento e endereços não bastam mais.
+8. **Desafio final:** situação mais complexa, reunindo os elementos anteriores e comparando a reação inicial com a reação final.
+
+Na versão final, aplicada na segunda oficina, a atividade ficou mais conceitual: houve um momento dedicado à reflexão e à busca de uma solução, sem tantos cenários quantos na primeira aplicação. Também foram incorporados tópicos práticos de verificação de segurança — HTTPS e cadeado do navegador, checagem de reputação de sites no VirusTotal e no Reclame Aqui, cuidados com a conta GOV.BR — além de uma demonstração prática de uso de um agente de IA como assistente para tarefas simples do dia a dia.
+
+### Roteiro
 
 | Etapa | Duração | Atividade | Participação do público | Recursos |
 | --- | ---: | --- | --- | --- |
-| Recepção | 30min | Se reunir em sala e em um local conhecido com antecedência (encontro às 8h30 em um lugar que todos conhecem, para evitar que as pessoas se percam, já que a atividade começa às 9h) | Chegada e acomodação | Sala |
-| Apresentação | 15min | Apresentação do grupo e da proposta | Apresentação breve e compartilhamento de experiências  | Sala |
-| Introdução | 15min | Explicação rápida sobre a IA, comparação entre áudio real e gerado por IA e relacionar geração de mídia às fraudes | perguntas e comentários, tentam identificar diferenças e justificam respostas e discutem possíveis usos maliciosos  | Sala, projetor e slides |
-| Dinâmica - Golpe ou verdade? | 20 min | Situações de dificuldade crescente | Classificam e justificam as respostas em grupo | Plaquinhas com alternativas e slides |
-| Dinâmica - Ache as pistas  | 15 min | Análise de conversa simulada | Identificam elementos suspeitos | Conversa projetada ou impressa |
-| Dinâmica - O que você faria? | 20 min | Situações em que precisam escolher uma das alternativas de ação | Decidem e justificam como agiriam | Slides e placas |
-| Prevenção - estratégias de proteção | 25min | Construção do “Parou → Confirmou → Pagou” | Propõem formas seguras de confirmação, incluindo palavras de segurança | Slides e lousa |
-| Desafio final | 15 min | Situação mais complexa reunindo os elementos anteriores, respostas e discussões mais rápidas | Analisam e decidem como agir | Slides e áudios |
-| Coffee Break | 20 min | Encerramento informal | Conversa e interação | Coffee |
+| Recepção | 30 min | Encontro em local conhecido com antecedência, para evitar que as pessoas se percam | Chegada e acomodação | Sala |
+| Apresentação | 15 min | Apresentação do grupo e da proposta | Apresentação breve e compartilhamento de experiências | Sala e slides |
+| Introdução | 15 min | Explicação rápida sobre IA, comparação entre áudio real e gerado por IA e relação com fraudes | Perguntas, comentários, identificação de diferenças e discussão de usos maliciosos | Sala, projetor e slides |
+| Dinâmica — Golpe ou verdade? | 20 min | Situações de dificuldade crescente | Classificam e justificam as respostas | Plaquinhas e slides |
+| Dinâmica — Ache as pistas | 15 min | Análise de conversa simulada | Identificam elementos suspeitos | Conversa projetada ou impressa |
+| Dinâmica — O que você faria? | 20 min | Situações em que precisam escolher uma alternativa de ação | Decidem e justificam como agiriam | Slides e placas |
+| Prevenção — estratégias de proteção | 25 min | Construção do “Parou → Confirmou → Pagou” | Propõem formas seguras de confirmação, incluindo palavras de segurança | Slides e lousa |
+| Desafio final | 15 min | Situação mais complexa, reunindo os elementos anteriores | Analisam e decidem como agir | Slides e áudios |
+| Coffee break | 20 min | Encerramento informal | Conversa e interação | Coffee |
 
-**Duração total estimada:** ~2h05 de atividade + 20min de coffee break (a recepção começa às 8h30, 30min antes do início)
+**Duração total estimada:** ~2h05 de atividade + 20 min de coffee break (a recepção começa 30 min antes do início).
 
-## Planejamento da Primeira Aplicação
+O roteiro acima é o desenho de referência. Nas duas aplicações, o controle do tempo foi o principal desafio operacional: o número de etapas e a duração da discussão em cada bloco fizeram a oficina ultrapassar o horário previsto (ver as seções de registro das aplicações). Na segunda aplicação, a versão final foi mais conceitual, com menos cenários de dinâmica e a inclusão de tópicos práticos de verificação.
 
-### Articulação para a Primeira Aplicação
+### Materiais e Recursos
 
-- **Público previsto:** 60+
-- **Contexto de aplicação:** Sala de aula da Unicamp
-- **Número estimado de participantes:** 20 pessoas
-- **Período previsto:** 16 de outubro, das 8:30 às 11:30
+**Materiais produzidos e utilizados**
 
-**Estado atual da articulação:**
-Já aplicamos a oficina, no dia 16/10/2026. Conseguimos reservar a sala para a apresentação, organizar o coffee break, imprimir os chaveiros em 3D, pedir e receber os panfletos, finalizar a nossa apresentação de slides e os formulários para a inscrição e o feedback, além de divulgar a oficina, criar o grupo de WhatsApp e enviar os lembretes aos participantes.
+- Apresentação de slides (versão final com layout limpo e fontes grandes);
+- Áudios reais e áudios sintetizados (plataforma de IA);
+- Situações da dinâmica “Golpe ou verdade?”;
+- Conversa simulada da dinâmica “Ache as pistas”;
+- Cenários da dinâmica “O que você faria?”;
+- Situação utilizada no desafio final;
+- Placas ou cartões de resposta utilizados pelos grupos;
+- Material visual da estratégia “Parou → Confirmou → Pagou”;
+- Formulário de inscrição;
+- Instrumento de coleta das respostas/evidências da atividade;
+- Formulário de feedback (aplicado na primeira oficina);
+- Material de divulgação;
+- Panfletos do CERT.br (“Golpes: Evite Fraudes”, “Golpes: Caiu? Veja o que Fazer”, “Golpes: Não se Deixe Enganar”);
+- Chaveiros impressos em 3D (brinde).
 
-**Resultado da aplicação:**
-A oficina foi muito bem recebida pelos participantes: todos elogiaram, acharam a atividade divertida e comentaram que aprenderam bastante. Tivemos, porém, um problema com o tempo: gostaríamos de ter terminado às 11h, mas acabamos terminando às 12h15.
-Outro feedback que já surgiu foi sobre o tamanho dos textos nos slides: especialmente nas situações das dinâmicas, o template ocupava muito espaço da apresentação e as letras ficaram pequenas.
+**Recursos para a aplicação**
 
-### Alternativas e Contingências
+- Notebook para a apresentação;
+- Sala;
+- Projetor + sistema de áudio;
+- Conexão à internet;
+- Energia elétrica na sala;
+- Panfletos do CERT.br;
+- Cópia de todos os áudios e slides;
+- Materiais impressos de contingência;
+- Canetas;
+- Placas para que os grupos possam responder às perguntas das dinâmicas.
 
-Caso a sala inicialmente planejada não esteja disponível, será buscado outro espaço da Unicamp adequado à realização das dinâmicas (pensamos na Praça da Paz). O grupo manterá versões previamente preparadas dos materiais que possam ser utilizadas offline e, quando possível, versões impressas das situações utilizadas. Logo, também está preparada para indisponibilidade de energia, internet ou projetor.
-Caso o número de inscrições do público inicialmente contatado (grupo de extensão 60+ que um dos integrantes trabalha) seja inferior ao esperado, a divulgação será ampliada por meio de canais institucionais e das redes de contato dos integrantes. Como o público inicial será de 20 pessoas, consideramos não ser um problema.
-Os elementos complementares como coffee break e chaveiros não serão considerados como requisitos para a realização da oficina. Apesar disso, se tivermos problema com o coffee podemos substituir com a compra de bolo e café na padaria e contactar os professores sobre o problema.
+**Testes necessários**
 
-## Plano de Desenvolvimento
+- **Teste piloto completo:** executar o roteiro para verificar duração total, transições e clareza das instruções;
+- **Áudios:** verificar volume, inteligibilidade e reprodução no equipamento utilizado;
+- **Dinâmicas:** verificar se as situações têm dificuldade adequada e se as instruções são claras;
+- **Slides:** verificar legibilidade à distância, tamanho das fontes, contraste e tempo de apresentação;
+- **Equipamentos:** testar notebook, projetor, sistema de áudio e adaptadores;
+- **Funcionamento offline:** confirmar que slides, áudios e demais materiais podem ser usados sem internet;
+- **Formulários:** testar acesso, envio e armazenamento das respostas;
+- **Reserva da sala:** confirmar previamente a reserva e o horário de uso, incluindo eventuais reservas do mesmo espaço por terceiros.
 
-| Entregável / Resultado | Tarefa | Responsável(is) | Prazo | Situação |
-| --- | --- | --- | --- | --- |
-| Pedido dos fascículos do Cert.br | Reunir informações de quais fascículos os grupos querem, e fechar o pedido deles junto ao setor de comunicação do Nic.br | Artur Dias | 25/09/2026 | Concluído |
-| Sala para a oficina | Reservar sala com mesas, cadeiras, projetor, canetas, papel, lousa, etc... | Camila Parizoto | 01/10/2026 | Concluído |
-| Coffee | Combinar data, quantidade e opções | Camila Parizoto | 01/10/2026 | Concluído |
-| Marcar impressão dos chaveiros | Definir o modelo de chaveiros e combinar a impressão | Camila Parizoto | 01/10/2026 | Concluído |
-| Slides | Planejar e editar os slides com as informações importantes | Todos | 11/10/2026 | Concluído |
-| Apresentação ensaiada | Ensaiar, testar e alterar, se necessário, a apresentação/roteiro da oficina | Todos | 11/10/2026 | Concluído |
-| Chaveiros prontos | Retirar os chaveiros combinados e impressos | Rayssa Aguiar | 09/10/2026 | Concluído |
-| Desenvolver post/arte de divulgação | Desenvolver um post chamativo para atrair participantes para a oficina via rede social | Luana Oliveira | 09/10/2026 | Concluído |
-| Divulgação do post | Enviar e-mail apresentando a oficina e chamando as pessoas | Luana Oliveira | 09/10/2026 | Concluído |
-| Divulgação da oficina na extensão de idosos | Enviar e-mail apresentando a oficina e chamando as pessoas | Rayssa Aguiar | 09/10/2026 | Concluído |
-| Abrir o formulário de inscrições | Abrir o formulário para as 20 pessoas se inscreverem | Artur Dias | 09/10/2026 | Concluído |
-| Criar grupo de Whatsapp | Criar grupo no Whatsapp com aqueles que concordaram em ser envolvidos no grupo | Tiago Gutiérrez | 09/10/2026 | Concluído |
-| Lembrete sobre a oficina | Lembrar as pessoas sobre a realização da oficina pelo Whatsapp ou e-mail | Tiago Gutiérrez | 12/10/2026 - 15/10/2026 | Concluído |
-| Formulário de feedback sobre a oficina | Disponibilizar um formulário para coletar feedbacks, críticas, opiniões e sugestões sobre a primeira oficina | Tiago Gutiérrez | 15/10/2026 | Concluído |
+### Avaliação
 
-
-### Dependências Críticas
-
-- Confirmação do local antes da validação final dos equipamentos necessários para a oficina.
-- Finalização das dinâmicas e dos materiais antes da realização do teste piloto.
-- Realização do teste piloto antes dos ajustes finais de conteúdo, instruções e duração.
-- Finalização do material de divulgação e definição do local antes da divulgação ampla da oficina.
-- Obtenção das inscrições antes da criação do canal de comunicação e envio dos lembretes aos participantes.
-
-## Materiais e Recursos
-
-### Materiais a Desenvolver
-
-- Apresentação de slides
-- Áudios reais e áudios sintetizados (plataforma de IA)
-- Situações da dinâmica “Golpe ou verdade?”
-- Conversa simulada da dinâmica “Ache as pistas”
-- Cenários da dinâmica “O que você faria?”
-- Situação utilizada no desafio final
-- Placas ou cartões de resposta utilizados pelos grupos
-- Material visual da estratégia “Parou → Confirmou → Pagou”
-- Formulário de inscrição
-- Instrumento de coleta das respostas/evidências da atividade
-- Formulário de feedback
-- Material de divulgação
-
-### Recursos para a Aplicação
-
-- Notebook para a apresentação
-- Sala
-- Projetor + sistema de áudio
-- Conexão à internet
-- Energia elétrica na sala
-- Panfletos (os livrinhos que a gente pediu por e-mail)
-- Cópia de todos os áudios e slides
-- Materiais impressos de contingência
-- Canetas
-- Placas para que os grupos possam responder às perguntas das dinâmicas
-
-### Testes Necessários
-- Teste piloto completo da oficina: executar previamente o roteiro para verificar duração total, transições e clareza das instruções
-- Áudios: verificar volume, inteligibilidade e reprodução no equipamento que será utilizado.
-- Dinâmicas: verificar se as situações possuem dificuldades adequadas e se as instruções permitem compreender claramente o que deve ser feito
-- Slides: verificar legibilidade à distância, tamanho das fontes, contraste e tempo de duração da apresentação para garantir que cabe no roteiro previsto.
-- Equipamentos: testar notebook, projetor, sistema de áudio e adaptadores
-- Funcionamento offline: confirmar que slides, áudios, e demais materiais podem ser utilizados sem internet
-- Formulários: testar acesso, envio e armazenamento das respostas
-- Avaliação: verificar se as situações inicial e final permitem observar mudanças nas estratégias utilizadas sem depender apenas da percepção subjetiva dos participantes
-
-## Avaliação
-
-### Indicadores de Sucesso
+**Indicadores de sucesso**
 
 | Objetivo | Indicador / Evidência |
 | --- | --- |
-| Noção sobre IA | Entender minimamente o que é IA e o que ela pode fazer (de bom e de ruim)  |
-| Conhecimento de que nunca devem ser realizados pagamentos sem confirmações prévias | O grupo alvo não realizaria pagamentos online no primeiro momento em que lhes for pedido. |
-| Identificar pistas suspeitas de golpes e fraudes digitais | O grupo alvo aprende a perceber quando um texto está escrito de forma em que a pessoa que se supõe que é não é o jeito que ela escreve na internet. |
-| Diferenciar golpes de situações reais | O grupo alvo fica atento quando a mensagem citar algum evento incomum ou atípico de se ocorrer. |
-| Ajudá-los a entender que, hoje, nomes, fotos e áudios pré-gravados não são mais suficientes para legitimar um pedido  | O grupo alvo apenas realizar pagamentos após conversar com a pessoa na vida real. |
-| Estabelecer uma regra principal para realizar transações em dinheiro | O grupo alvo cria um código, ou método de segurança que não dependa de informações pessoais facilmente encontradas na internet, para garantir estar conversando com um familiar |
+| Noção sobre IA | Entender minimamente o que é IA e o que ela pode fazer (de bom e de ruim) |
+| Nunca realizar pagamentos sem confirmações prévias | O participante não realiza pagamentos no primeiro momento em que lhe são solicitados |
+| Identificar pistas suspeitas de golpes e fraudes digitais | O participante percebe incoerências na forma de escrita e em outros sinais da mensagem |
+| Diferenciar golpes de situações reais | O participante fica atento quando a mensagem cita um evento incomum ou atípico |
+| Entender que nomes, fotos e áudios não legitimam um pedido | O participante só realiza pagamentos após confirmar a solicitação por outro meio |
+| Estabelecer uma regra de segurança para transações | O participante adota um código ou método de confirmação que não dependa de informações públicas |
+| Reconhecer indicadores reais de segurança | O participante identifica o cadeado/HTTPS, entende seus limites e sabe verificar a reputação de um site |
 
-### Coleta de Evidências e Feedback
+**Coleta de evidências e feedback**
 
-A coleta de evidências ocorrerá ao longo da própria oficina e ao final da atividade. Nas primeiras situações apresentadas, serão registradas as decisões e justificativas dos participantes antes da apresentação das principais estratégias de verificação. Vamos anotar essas respostas, que funcionarão como referência inicial.
-Durante as dinâmicas o grupo observará quais sinais são identificados, quais justificativas são utilizadas e quais ações os participantes propõem diante das situações apresentadas.
-No desafio final, será apresentada uma situação mais complexa, construída para exigir a aplicação das respostas observadas no início da atividade, verificando principalmente se os participantes passaram a utilizar estratégias de confirmação antes de agir.
-Ao final, será disponibilizado também um formulário de feedback sobre a experiência, no qual os participantes poderão avaliar as dinâmicas e fornecer críticas e sugestões. Esse formulário será utilizado principalmente para aperfeiçoar a segunda aplicação da oficina, enquanto a avaliação dos objetivos será baseada prioritariamente nas decisões e estratégias observadas durante as atividades.
+A coleta de evidências ocorreu ao longo das próprias oficinas e ao final da atividade. Nas primeiras situações apresentadas, foram registradas as decisões e justificativas dos participantes antes da apresentação das principais estratégias de verificação, servindo como referência inicial.
 
-## Riscos e Desafios
+Durante as dinâmicas, a equipe observou quais sinais foram identificados, quais justificativas foram utilizadas e quais ações os participantes propuseram diante das situações. No desafio final, apresentou-se uma situação mais complexa, construída para exigir a aplicação das respostas discutidas, verificando principalmente se os participantes passaram a usar estratégias de confirmação antes de agir.
+
+Ao final da primeira oficina, foi disponibilizado um formulário de feedback sobre a experiência, usado principalmente para aperfeiçoar a segunda aplicação. A avaliação dos objetivos baseia-se prioritariamente nas decisões e estratégias observadas durante as atividades.
+
+### Riscos e Desafios
 
 | Risco / Desafio | Possível impacto | Estratégia |
 | --- | --- | --- |
-| Não conseguir sala | Caso não seja possível usar uma sala | Podemos ir para um lugar calmo, que possamos passar as informações que gostaríamos e fazer as dinâmicas, sem a sala não seria possível mostrar slides, mas ainda poderíamos transmitir a mensagem que queremos |
-| Não conseguir coffee/chaveiros | Pode não dar certo o coffee ou chaveiros | Por serem "brindes", não são bloqueantes para a realização da oficina, podemos pensar em imprimir certificados para ficar como prêmio |
-| Não conseguir os fascículos | Pode ser que os fascículos não cheguem a tempo | Caso isso aconteça, podemos mostrar o .pdf online e compartilhar o link para o site do Cert.br com os fascículos |
-| Formulário não bater 20 pessoas | Pode ser que poucas pessoas se interessem após a primeira divulgação | Caso isso aconteça, podemos divulgar diretamente com pessoas que nós conhecemos, por e-mail, redes sociais, etc. |
-| Falha na reprodução dos áudios | Compromete o momento da plataforma de IA | Testar previamente e manter os arquivos offline em mais de um dispositivo |
-| Falta de internet | Apresentação ficará indisponível | Materiais offline e alternativa impressa |
-| Dinâmicas demorarem mais do que o previsto | Etapas finais podem ser prejudicadas | Teste piloto e definição prévia de etapas a serem reduzidas + discussão de estratégias |
-| Dificuldade de leitura e/ou escuta | Parte do público pode não acompanhar os materiais | Fontes grandes, bom contraste, leitura oral e alta (talvez microfone), além de espalhamento do grupo pela sala para acompanhamento mais focado |
-| Exemplo gerar constrangimento ou medo | Pode reduzir participação | Evitar exposição individual e deixar claro o caráter educativo e simulado das situações |
+| Não conseguir sala ou conflito de reserva | Sem sala, não é possível projetar slides | Buscar outro espaço adequado; manter versões impressas dos materiais; confirmar a reserva e o horário antes da aplicação |
+| Não conseguir coffee/chaveiros | Brindes não saem como planejado | Não são bloqueantes; substituir por impressão de certificados |
+| Não conseguir os fascículos | Fascículos não chegam a tempo | Mostrar o PDF online e compartilhar o link do site do CERT.br |
+| Número de inscritos acima do esperado | Inscrições excedem a capacidade | Ampliar a divulgação e, se necessário, organizar lista de espera ou nova data |
+| Baixa presença em relação às inscrições | Público menor do que o planejado | Reforçar lembretes de confirmação; escolher dia e horário com maior adesão |
+| Falha na reprodução dos áudios | Compromete o momento da demonstração de IA | Testar previamente e manter os arquivos offline em mais de um dispositivo |
+| Falta de internet | Parte da demonstração fica indisponível | Materiais offline e alternativa impressa |
+| Dinâmicas demorarem mais que o previsto | Etapas finais são prejudicadas | Teste piloto e definição prévia de etapas a serem reduzidas; designar um cronometrista |
+| Dificuldade de leitura e/ou escuta | Parte do público não acompanha os materiais | Fontes grandes, bom contraste, leitura oral e espalhamento do grupo pela sala |
+| Exemplo gerar constrangimento ou medo | Reduz a participação | Evitar exposição individual e deixar claro o caráter educativo e simulado das situações |
+
+### Materiais para Reutilização
+
+Os materiais finais estão organizados em duas pastas do Google Drive, acessíveis a qualquer pessoa com o link. A pasta da segunda oficina reúne a **versão final** dos slides e materiais; a pasta da primeira oficina mantém o registro da versão inicial e o vídeo da aplicação.
+
+| Material | Finalidade e modo de uso | Arquivo ou link | Preparação / dependências |
+| --- | --- | --- | --- |
+| Slides e materiais da 1ª aplicação | Guiar toda a oficina: exposição inicial, dinâmicas e tópicos de verificação | [Pasta Drive — 2ª oficina](https://drive.google.com/drive/folders/10JWegK3kbCJWPoGK4WasTyCwDiTIzYYq?usp=sharing) | Projetor com som; layout e fontes já preparados para leitura à distância |
+| Slides e materiais da 1ª aplicação | Referência da versão inicial; reúne slides, formulário e demais materiais produzidos | [Pasta Drive — 1ª oficina](https://drive.google.com/drive/folders/1jCkI3gVlXxO1tKzW7kfrkjYpgMGVQNS2?usp=sharing) | Navegador; acesso por link (sem exigir conta) |
+| Formulário de inscrição e de feedback | Inscrição prévia do público e coleta de avaliação | Incluído nas pastas do Drive | Criar cópia/ajustar antes de cada aplicação |
+| Vídeo da 1ª aplicação | Registro audiovisual da oficina, útil para treinar novos facilitadores | [youtu.be/565nvjZvP5s](https://youtu.be/565nvjZvP5s) | Internet para assistir |
+| Panfletos do CERT.br | Material de apoio entregue aos participantes ao final | Materiais do [CERT.br](https://www.cert.br/) | Solicitar com antecedência ao NIC.br; alternativa é compartilhar o PDF online |
+
+**Dependências e limitações de acesso:** os materiais dependem de projetor com áudio e, para a demonstração de IA, de internet; há versões offline/impressas de contingência. Os áudios sintetizados foram gerados em plataforma de IA e devem ser baixados previamente. Nenhum material inclui listas nominais, respostas individuais identificáveis ou imagens sem autorização.
+
+## Primeira Aplicação — Registro e Resultados
+
+- **Data ou período:** 16 de outubro de 2026, das 8h30 às 12h15
+- **Local/contexto:** Sala de aula da Unicamp
+- **Público atendido:** pessoas 60+ (participantes do programa UniversIDADE e comunidade), com uma acompanhante de cerca de 20 anos
+- **Número de participantes:** 12 presentes
+- **Duração efetiva:** ~3h45 no total (recepção às 8h30 e encerramento às 12h15 — 1h15 além do horário de término previsto, 11h00)
+
+A primeira aplicação atingiu os objetivos pedagógicos centrais e contou com alto engajamento. A intercalação entre explicações breves sobre Inteligência Artificial, demonstração com áudio sintetizado e dinâmicas práticas (“Golpe ou verdade?”, “Ache as pistas” e “O que você faria?”) gerou identificação imediata. O bloco final de prevenção — consolidando a regra “Parou → Confirmou → Pagou” (repetida em voz alta pelo grupo para memorização), a criação de uma palavra secreta familiar e o acolhimento, retirando a culpa da vítima — promoveu boas trocas de experiência.
+
+Um aprendizado importante surgiu nas dinâmicas: o grupo já desconfiava de golpes mais conhecidos, mas, em uma situação planejada como **legítima** (uma conversa histórica entre mãe e filho pelo número já salvo, referenciando um acordo de PIX combinado pessoalmente no dia anterior), vários participantes acharam tratar-se de golpe. Isso mostrou que, além de identificar sinais de fraude, é importante ajudar o público a reconhecer critérios seguros de verificação, para não gerar desconfiança excessiva em situações reais.
+
+**Dificuldades operacionais:**
+
+1. **Estouro do tempo planejado:** encerramento às 12h15 em vez das 11h00 previstas, impulsionado tanto pelo tempo das apresentações pessoais iniciais quanto pelas discussões prolongadas em cada cenário das dinâmicas.
+2. **Legibilidade dos slides:** o template gráfico ocupava uma área visual grande, comprimindo os textos das conversas simuladas e deixando as letras pequenas para leitura à distância.
+
+**Evidências e feedback da primeira aplicação:**
+
+- **Observações da equipe:** os participantes decifraram rapidamente cenários de golpes tradicionais, mas tiveram dificuldade em diferenciar casos legítimos bem contextualizados; na etapa de prevenção, participaram ativamente da repetição da regra “Parou → Confirmou → Pagou”.
+- **Feedback dos participantes (6 respondentes no formulário online):** todos os 6 (100%) afirmaram que recomendariam a oficina “com certeza”; na escala de satisfação de 1 a 5, 5 participantes atribuíram nota 5 e 1 atribuiu nota 1 (como os comentários abertos foram elogiosos, interpretou-se a nota 1 como erro de clique). As etapas favoritas foram o bloco de prevenção e a dinâmica “Golpe ou verdade?”. As sugestões incluíram ajustar o template do PowerPoint, ampliar as letras, agilizar as apresentações pessoais e aprofundar temas técnicos.
+- **Limitações da coleta:** dos 12 presentes, apenas 6 responderam ao formulário digital, possivelmente devido ao atraso no encerramento e ao preenchimento via celular.
+
+## Segunda Aplicação — Registro e Resultados
+
+- **Data ou período:** 19 de novembro de 2026 (quinta-feira), das ~10h às ~12h30
+- **Local/contexto:** sala FE12, Unicamp
+- **Público atendido:** pessoas 60+ (programa UniversIDADE, funcionários, ex-funcionários e aposentados)
+- **Número de participantes:** 16 respostas de inscrição (1 duplicada), portanto 15 inscritos únicos; 3 presentes
+- **Duração efetiva:** ~2h30
+
+A segunda aplicação manteve a mesma divulgação da primeira — envio por e-mail via secretaria e nos mesmos grupos —, na segunda vez com ainda mais antecedência. Apesar disso, a presença foi muito baixa (3 de 15 inscritos), o que a equipe atribui principalmente à **data escolhida**: uma quinta-feira de manhã, véspera de feriado, em contraste com a primeira oficina, realizada numa sexta-feira. Os três participantes que compareceram eram do público esperado (60+).
+
+Foram aplicados os ajustes planejados a partir da primeira aplicação:
+
+- **Slides reformulados:** layout limpo, ocupando melhor toda a área do slide, com fontes grandes, textos diretos e apenas imagens decorativas que não atrapalham a leitura. A passagem dos slides foi tranquila e bem dimensionada ao público.
+- **Apresentações mais ágeis e conteúdo mais conceitual:** início mais pontual e fala mais rápida. Em alguns blocos isso funcionou e a oficina ficou mais rápida; em outros, a discussão ainda se alongou, como na primeira vez. Houve menos dinâmicas e menos cenários, com mais foco conceitual e um momento dedicado a pensar em uma solução.
+- **Novos tópicos de verificação de segurança:** HTTPS e cadeado do navegador, checagem de reputação de sites no VirusTotal e no Reclame Aqui e cuidados com a conta GOV.BR (entendida como a “assinatura” do cidadão, cuja senha nunca deve ser compartilhada). Foi reforçada a ideia de que o cadeado é um bom sinal, mas não garante 100% de segurança, pois golpistas conseguem burlar indicadores visuais.
+- **Demonstração prática de IA:** uso de um agente de IA (ChatGPT) como assistente em tarefas simples — resumir um comunicado de manutenção de condomínio longo e indicar o que não constava no texto, e sugerir uma receita a partir de ingredientes disponíveis. Uma participante nunca havia usado nenhuma ferramenta de IA, e a demonstração mostrou que a IA não precisa ser algo complexo, podendo ajudar no dia a dia.
+- **Regra de prevenção:** a mesma regra “Parou → Confirmou → Pagou” foi incentivada com esse grupo.
+
+**Imprevistos:**
+
+- O coffee break chegou antes do previsto, e a equipe decidiu realizá-lo no início, para não esfriar o ritmo da oficina.
+- A equipe descobriu, durante a atividade, que havia uma reserva da sala FE12 para outro professor. Isso obrigou a agilizar e a **pular alguns tópicos ao final**, encerrando a oficina por volta das 12h30. A avaliação da equipe é de que, se a oficina tivesse começado às 9h (como na primeira aplicação), o conteúdo teria cabido no tempo disponível.
+
+**Observações da equipe:** os três participantes pareceram compreender os novos tópicos; ninguém conhecia o cadeado/HTTPS nem o VirusTotal antes da oficina. A demonstração de IA gerou reação positiva, especialmente pela participante que nunca havia interagido com ferramentas do tipo.
+
+### Caracterização dos Participantes
+
+| Informação | Primeira aplicação | Segunda aplicação |
+| --- | ---: | ---: |
+| Inscritos | 19 (20 respostas, 1 duplicada) | 15 (16 respostas, 1 duplicada) |
+| Participantes presentes | 12 | 3 |
+| Respostas à avaliação | 6 | — |
+| Faixa etária / perfil | 60+; incluiu 1 acompanhante de ~20 anos | 60+ |
+| Contexto do público | Programa UniversIDADE, funcionários, ex-funcionários e aposentados (Unicamp) e comunidade | Programa UniversIDADE, funcionários, ex-funcionários e aposentados (Unicamp) e comunidade |
+
+Os números de inscritos e presentes foram obtidos, respectivamente, pelo formulário de inscrição e pela contagem em sala. Como a avaliação da segunda aplicação teve baixa base (3 presentes), quaisquer conclusões sobre o público da segunda oficina são apenas indicativas e não devem ser generalizadas.
+
+### Evidências e Resultados da Avaliação
+
+| Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
+| --- | --- | --- | --- |
+| Reconhecer sinais de golpes conhecidos | Observação nas dinâmicas (1ª aplicação) | Participantes decifraram rapidamente cenários tradicionais de golpe | Observação não padronizada |
+| Diferenciar golpes de situações legítimas | Dinâmica “Golpe ou verdade?” (1ª aplicação) | Vários classificaram uma conversa legítima bem contextualizada como golpe | Sem medida anterior comparável; indica excesso de desconfiança |
+| Aplicar a regra “Parou → Confirmou → Pagou” | Observação + repetição coletiva (1ª aplicação) | O grupo repetiu a regra em voz alta e discutiu formas de confirmação com familiares | Sem verificação posterior de uso no cotidiano |
+| Satisfação e recomendação | Formulário de feedback (1ª aplicação) | 6 de 6 respondentes recomendariam “com certeza”; 5 de 6 deram nota 5, 1 deu nota 1 | Amostra pequena (6 de 12 presentes) |
+| Reconhecer indicadores reais de segurança (HTTPS, cadeado, VirusTotal, Reclame Aqui) | Observação na oficina (2ª aplicação) | Ninguém conhecia esses recursos antes; participantes pareceram entender os conceitos e sua finalidade | Apenas 3 presentes; observação não padronizada |
+| Noção sobre IA / uso prático | Demonstração de agente de IA (2ª aplicação) | Reação positiva; uma participante teve seu primeiro contato com IA | Sem instrumento de medida; apenas impressão da equipe |
+
+**Sobre a comparação antes/depois:** o projeto previa observar mudanças nas decisões dos participantes entre o início e o fim da oficina. Nas duas aplicações, essas observações ocorreram de forma qualitativa, sem um instrumento padronizado aplicado antes e depois com o mesmo grupo. Por isso, não são apresentados números de comparação antes/depois: as medidas não foram construídas de forma comparável.
+
+## Análise Comparativa das Duas Aplicações
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| --- | --- | --- | --- | --- |
+| Legibilidade dos slides | Fontes pequenas e template ocupando muito espaço nas situações | Layout limpo, fontes grandes e ocupação melhor do slide | Passagem dos slides tranquila, bem dimensionada ao público | A mudança de layout resolveu a legibilidade; foi a melhoria mais claramente demonstrada |
+| Duração e horário | Encerrou 12h15 (previsto 11h00) | Agilizar apresentações, reduzir dinâmicas, iniciar mais pontualmente | Começou ~10h; encerrou ~12h30 por reserva de terceiros, com cortes no final | O controle de tempo segue frágil; horário de início e reservas externas da sala são decisivos |
+| Condução das dinâmicas | Vários cenários, com discussões longas | Menos cenários, foco mais conceitual e um momento de reflexão | Ainda houve alongamento em alguns blocos | Reduzir cenários não basta; é preciso cronometrar cada bloco |
+| Conteúdo abordado | Foco em prevenção e uso malicioso de IA | Inclusão de verificação de sites (HTTPS, VirusTotal, Reclame Aqui), GOV.BR e demonstração de IA | Tópicos aplicados; nenhum participante conhecia os recursos | A ampliação de conteúdo foi implementada e teve boa recepção observada |
+| Presença / adesão | 12 presentes | Manter divulgação e aumentar antecedência | 15 inscritos, 3 presentes | A data e o turno influenciam mais a presença do que a antecedência da divulgação |
+
+### Resultados, Limitações e Lições Aprendidas
+
+Quanto aos objetivos, há evidências de que a oficina **desperta reflexão e consolida a regra de verificação**: na primeira aplicação, o grupo reconheceu golpes conhecidos com facilidade, repetiu ativamente a regra “Parou → Confirmou → Pagou” e discutiu estratégias de confirmação com familiares; o feedback (6 respondentes) foi unânime na recomendação. Na segunda aplicação, a inclusão de recursos concretos de verificação (HTTPS, VirusTotal, Reclame Aqui, GOV.BR) e a demonstração de IA ampliaram o repertório prático do público, ainda que com apenas 3 participantes.
+
+Por outro lado, **não foi possível verificar ganho de aprendizagem com medida comparável**. O desenho previa comparar decisões antes e depois com o mesmo grupo, mas isso foi feito de forma qualitativa e não padronizada. Também não se confirmou se as estratégias ensinadas passaram a ser usadas no cotidiano após a oficina. A base de avaliação foi pequena nas duas aplicações (6 e 3 respondentes/participantes), o que limita generalizações.
+
+As principais **limitações** decorrem de fatores operacionais e de público: (i) o tempo da oficina estourou nas duas aplicações, prejudicando as etapas finais; (ii) na segunda, uma reserva de sala desconhecida pela equipe obrigou a cortar tópicos e encerrar às 12h30; (iii) a presença caiu muito na segunda aplicação, provavelmente por causa da data (quinta-feira, véspera de feriado); (iv) a coleta de avaliação foi incompleta, o que restringiu a interpretação dos resultados.
+
+Entre as **lições aprendidas**, destacam-se: confirmar previamente a reserva da sala e o horário, considerando eventuais reservas de terceiros; escolher com atenção dia e turno da oficina, priorizando períodos com maior adesão do público; iniciar no horário combinado e designar um integrante para cronometrar cada bloco; definir de antemão quais etapas podem ser reduzidas em caso de atraso; e reservar um tempo dedicado dentro do cronograma para a coleta de avaliação. Do ponto de vista de conteúdo, o layout com fontes grandes e linguagem direta mostrou-se uma escolha acertada para o público 60+.
+
+## Continuidade e Possibilidades de Evolução
+
+| Evidência ou dificuldade identificada | Melhoria futura sugerida | Prioridade / condição necessária | Como verificar se funcionou |
+| --- | --- | --- | --- |
+| Baixa presença na segunda aplicação (3 de 15) | Escolher dia e turno com maior adesão do público, evitando vésperas de feriado e horários de aula | Depende do calendário acadêmico e dos parceiros de divulgação | Comparar número de presentes em relação aos inscritos |
+| Conflito de reserva da sala FE12 com outro professor | Confirmar por escrito a reserva e o horário da sala, incluindo reservas de terceiros | Antes de cada aplicação | Duração efetiva compatível com o roteiro |
+| Atraso recorrente no cronograma | Iniciar pontualmente, designar um cronometrista e enxugar etapas previamente definidas | A cada aplicação | Horário real de início e término de cada bloco |
+| Avaliação limitada por baixa resposta | Aplicar um formulário curto dentro da própria sessão, com apoio dos monitores, e comparar antes/depois com instrumento padronizado | A cada aplicação; requer tempo dedicado no cronograma | Número de respostas por número de presentes e comparação pré/pós |
+| Público 60+ heterogêneo no uso de tecnologia | Manter materiais com fontes grandes e oferecer apoio individual (mentorias/prática guiada) | Depende do número de monitores disponíveis | Observação de participação e feedback qualitativo |
+| Interesse por aprofundamento (bancos, GOV.BR, verificação de sites) | Consolidar os tópicos práticos já adicionados e, se possível, criar material de consulta pós-oficina | Força de trabalho disponível | Reaplicação dos tópicos em novas oficinas |
+
+**Recomendações adicionais para futuras equipes:** preservar o formato de oficina com demonstração inicial de IA e a regra “Parou → Confirmou → Pagou”, que se mostraram os elementos mais eficazes; manter o layout de slides com fontes grandes; considerar formatos alternativos (oficinas mais curtas e repetidas, ou parcerias com programas de extensão) para reduzir o impacto da baixa adesão; e, sempre que possível, medir antes e depois com o mesmo grupo para permitir conclusões mais robustas sobre aprendizagem.
 
 ## Referências
 
-- Palestra da Miriam Von Zuben, do Cert.br, no dia 10/09/2026 - e os materiais didáticos produzidos pelo Cert e apresentados por ela.
-- Materiais produzidos: https://drive.google.com/drive/folders/1jCkI3gVlXxO1tKzW7kfrkjYpgMGVQNS2?usp=sharing
+- Palestra da Miriam Von Zuben, do CERT.br, em 10/09/2026, e os materiais didáticos produzidos pelo CERT.br apresentados por ela.
+- CERT.br — materiais “Golpes: Não se Deixe Enganar”, “Golpes: Evite Fraudes” e “Golpes: Caiu? Veja o que Fazer”. Disponível em: <https://www.cert.br/>.
+- Vídeo da primeira oficina. Disponível em: <https://youtu.be/565nvjZvP5s>.
