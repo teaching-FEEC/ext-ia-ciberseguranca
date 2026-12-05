@@ -172,4 +172,61 @@ Notamos uma leve rigidez na forma como algumas perguntas do quiz impresso foram 
 - CERT.br - Fascículos da Cartilha de Segurança para a Internet (Materiais adotados para distribuição: "Golpes: Não se Deixe Enganar", "Evite Fraudes" e "Caiu? Veja o que Fazer").
 * FEBRABAN - Federação Brasileira de Bancos (Materiais de conscientização sobre fraudes e segurança digital).
 
+## Segunda Aplicação — Registro e Análise
+
+### Contexto da Aplicação
+
+- **Data ou período:** 10/11/2026.
+- **Local/contexto:** Comunidade Nossa Senhora de Fátima, em Várzea Paulista, SP. A atividade foi realizada com um grupo comunitário que já promove encontros coletivos para a terceira idade.
+- **Público atendido:** Pessoas com 60 anos ou mais.
+- **Número de participantes:** 22 participantes.
+- **Duração efetiva:** 90 minutos, das 14h às 15h30.
+
+### O que Aconteceu e Efeito dos Aprimoramentos
+
+A segunda aplicação representou um avanço importante em escala, atendendo um público mais de duas vezes maior do que o da primeira oficina em Jundiaí. A estrutura consolidada anteriormente, com slides diretos, simulações divididas em dois momentos, áudios gerados por inteligência artificial e operação totalmente offline, manteve o engajamento alto do início ao fim.
+
+**Efeito dos ajustes propostos na E4:**
+- A principal alteração realizada após a primeira aplicação foi a revisão dos enunciados do quiz, substituindo a abordagem imperativa sobre o que a pessoa "deveria fazer" por perguntas focadas em identificar a melhor decisão ou a atitude mais segura.
+- Na prática, essa mudança cumpriu o objetivo esperado: a leitura das perguntas soou mais acolhedora e menos avaliativa, reduzindo a hesitação dos participantes na hora de assinalar as alternativas e estimulando a conversa sobre como reagir com calma diante de tentativas de golpe.
+
+**O que funcionou bem e novos desafios:**
+- Mesmo com um grupo maior, o revezamento entre os cinco integrantes da equipe na condução dos blocos teóricos, das cinco simulações práticas e do quiz manteve a dinâmica fluida e a atenção renovada.
+- O áudio simulado por inteligência artificial voltou a gerar forte impacto, despertando a percepção prática de que não é mais seguro confiar apenas no reconhecimento de voz.
+- Com mais participantes presentes, o tempo dedicado ao apoio individual durante o preenchimento do quiz impresso e à roda de conversa final exigiu maior coordenação da equipe para garantir que todos fossem ouvidos e auxiliados sem pressa.
+
+### Evidências e Feedback
+
+- **Quiz:** A taxa de acertos permaneceu elevada, cerca de 90%, confirmando a assimilação das regras de ação apresentadas nas simulações, como não clicar em links suspeitos, verificar o extrato antes de devolver um PIX e ligar para um contato conhecido antes de fazer transferências.
+- **Feedback qualitativo:** Na roda de conversa, diversos participantes compartilharam relatos próprios ou de familiares que já haviam recebido mensagens suspeitas. A turma destacou positivamente a clareza das explicações, o respeito ao ritmo do grupo e a ausência de termos técnicos complexos. A comunidade demonstrou grande satisfação em receber a equipe e deixou as portas abertas para futuras oficinas de tecnologia voltadas ao público 60+.
+- **Materiais distribuídos:** Assim como na primeira aplicação, a entrega dos fascículos impressos da Cartilha CERT.br ao final do encontro foi muito bem recebida, reforçando o propósito de deixar um guia de consulta prática para o dia a dia e para compartilhamento com a família.
+- **Limitações da coleta:** Por ser um ambiente comunitário e acolhedor, a avaliação focou no desempenho coletivo do quiz e na escuta ativa durante a roda de conversa, sem aplicar questionários individuais longos que pudessem cansar os participantes ou comprometer o clima informal da oficina.
+
+---
+
+## Balanço Final do Projeto
+
+### Comparativo entre as Aplicações
+
+| Aspecto | Primeira Aplicação | Segunda Aplicação |
+| :--- | :--- | :--- |
+| **Data e Local** | 20/10/2026 — Complexo Cultural Argos, Jundiaí | 10/11/2026 — Comunidade Nossa Senhora de Fátima, Várzea Paulista |
+| **Público** | 9 participantes | 22 participantes |
+| **Duração** | 60 minutos | 90 minutos |
+| **Abordagem do Quiz** | Enunciados originais com tom mais imperativo | Enunciados reformulados com foco na melhor decisão e na atitude mais segura |
+| **Principal destaque** | Forte impacto do áudio de IA e validação inicial da didática | Escala para um grupo maior e validação da melhoria no tom das perguntas |
+
+### Alcance dos Objetivos
+
+Ao final das duas aplicações, o projeto **Click Seguro** cumpriu o objetivo geral de promover a literacia digital e a autonomia do público 60+ diante de ameaças virtuais. Os objetivos específicos foram atingidos de forma concreta:
+
+- **Reconhecimento de golpes e uso de IA:** Os participantes compreenderam como técnicas de engenharia social, como urgência, medo e promessas de dinheiro fácil se combinam com ferramentas de inteligência artificial para tornar fraudes mais convincentes.
+- **Verificação de informações e atitudes preventivas:** As simulações práticas e o quiz consolidaram hábitos simples e aplicáveis, como desconfiar de números novos, conferir extratos bancários, evitar links recebidos por mensagem e checar notícias alarmantes em fontes confiáveis.
+- **Autonomia no dia a dia:** A combinação da oficina presencial com a entrega dos fascículos impressos do CERT.br garantiu que o aprendizado não ficasse restrito ao momento do encontro.
+
+### Aprendizados da Equipe e Legado
+
+A condução das oficinas mostrou à equipe que ensinar segurança digital para a terceira idade depende muito mais de empatia, escuta e tradução de linguagem do que de profundidade técnica. Preparar todo o material para funcionar offline, testar equipamentos previamente e dividir a fala entre os cinco integrantes foram decisões essenciais para evitar imprevistos e criar um ambiente livre de julgamentos.
+
+Como legado, o projeto deixa um conjunto completo e reutilizável de materiais, composto por apresentação unificada com simulações, áudios demonstrativos e quiz formatado para impressão. Todo o material já foi testado e refinado em campo com dois grupos distintos e está pronto para ser reaplicado em novas turmas comunitárias.
 
