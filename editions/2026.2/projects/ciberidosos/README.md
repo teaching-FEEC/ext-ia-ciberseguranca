@@ -66,8 +66,6 @@ Faremos uma apresentação de golpes comuns:
 
 Mostraremos notícias, imagens ou vídeos e casos reais para tornar os conceitos mais palatáveis. Além disso, faremos simulações intercaladas com a explicação para mostrar como essas situações podem ocorrer.
 
-As ferramentas que o grupo vai usar para as simulações estão abaixo, disponíveis em ### Materiais para Reutilização. 
-
 #### 5. Segurança Digital: Como se Defender de Golpes (20 minutos)
 
 Após a apresentação dos principais tipos de golpes, serão abordadas medidas práticas de prevenção e proteção no mundo virtual. Mostraremos um passo a passo do que pode ser feito caso a pessoa suspeite de que está sendo vítima de um golpe, incluindo a ativação da ferramenta Proteção ao CPF, o cadastro e uso do Truecaller como filtro de chamadas (opcional).
