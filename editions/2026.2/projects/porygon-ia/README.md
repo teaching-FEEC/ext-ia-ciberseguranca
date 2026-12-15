@@ -167,6 +167,81 @@ Nós não realizamos um formulário para coletar o Feedback dos alunos, então u
 - **Pendências prioritárias:** Falta confirmar a escola e o dia que iremos realizar a aplicação, e terminar os novos materiais que utilizaremos
 - **Como verificaremos as melhorias:** Será feita uma avaliação qualitativa para verificar se os problemas da primeira aplicação foram solucionados, e vamos utilizar o formulário para coletar o Feedback dos alunos
 
+### Materiais para reutilização
+
+
+| Material | Finalidade e Modo de Uso | Arquivo/Link | Arquivo/Link | 
+| --- | --- | --- | --- |
+| Apresentação de slides | Começamos a aplicação com essa apresentação, apresentamos conceitos de Machine Learning e IA, apresente até o slide 44, faça o Kahoot e depois apresente o resto | https://docs.google.com/presentation/d/1va-yx0Ve3GlTpKfgMncnVbOj8U_2H2lcL2O2EhpY8z0/edit?usp=sharing | É necessário um projetor |
+| Kahoot | Consolidar os conhecimentos vistos na apresentação. Utilize a função “organizar ao vivo” para que os alunos entrem em grupos (a versão gratuita do Kahoot permite apenas 10 participantes) | https://create.kahoot.it/share/porygon-ai/39340596-92e3-4d0c-8e30-3badfab68ad2 | É necessário internet tanto para os alunos como para os aplicadores, computadores para pelo menos 1 aluno por grupo, além de um projetor |
+| Google Teachable Machine | Os alunos devem utilizar a ferramenta para criar o próprio modelo de reconhecimento de imagens de Pokémons enquanto são instruídos pelos aplicadores por meio da apresentação e acompanhamento | https://teachablemachine.withgoogle.com/ | É necessário internet e computador para todos os alunos para todos os alunos |
+| Formulário de entrega dos modelos | Os alunos irão entregar os modelos do Google Teachable Machine por link | https://docs.google.com/forms | É necessário internet tanto para os alunos como para os aplicadores |
+| Formulário de Feedback da aplicação | Formulário para avaliar a atividade conforme a opinião dos participantes, fornecido logo após o final da atividade | https://docs.google.com/forms/d/e/1FAIpQLSeUejDt9ofAn9r05jyzflCYtpx55Xzotvr9MyhWt124_6VFlQ/viewform | É necessário que os alunos tenham acesso a internet e algum dispositivo eletrônico |
+| AppSoteos | Pode ser utilizado de maneira opcional pelos aplicadores, serve para separar os alunos em grupos equivalente | https://app-sorteos.com/pt | É necessário internet e um projetor para os aplicadores, também é necessário ter uma lista com o nome dos alunos que participarão da aplicação |
+| Programa de Campeonato dos Modelos de Machine Learning | Programa criado para comparar os modelos de Machine Learning criados pelos alunos. Deve-se inserir uma imagem, nomear sua classe, e conferir a eficácia dos modelos no reconhecimento dela | https://luis277197.github.io/campeonato-modelos-machine-learning-pokemon/ | Não é necessário internet para seu funcionamento, mas sim para seu acesso. É recomendado ter uma pasta de imagens de pokémon a serem testadas no programa |
+
+### Segunda Aplicação - Registros e Resultados
+- **Data ou período analisado:** 07/11/2026
+- **Local/Contexto:** E.E. Professor Milton de Tolosa
+- **Público Atendido:** Alunos do nono ano e do ensino médio
+- **Número Aproximado de Participantes:** 12
+- **Duração Efetiva:** 2 horas
+
+Para a segunda aplicação, apenas dois dos cinco membros do grupo conseguiram participar. A idéia central da segunda aplicação foi a mesma que da primeira, apenas com pequenas modificações nos materiais. Aqui, porém, houveram problemas para conseguirmos encontrar um horário que fosse bom tanto para a escola como para nós, muito devido a eventos de fim de ano nas escolas e semanas de provas para nós. Além disso, notamos falta de interesse dos alunos que participaram, algo que consideramos o maior dos problemas durante a aplicação em si.
+
+### Caracterização dos Participantes
+
+| Informação | 1ª Aplicação | 2ª Aplicação |
+| --- | --- | --- |
+| Inscritos (se houve inscrição) | Não disponível | Não disponível |
+| Participantes presentes | 26 | 12 |
+| Respostas válidas à avaliação | 25 (se considerarmos os modelos desenvolvidos) | 7 (se considerarmos os modelos desenvolvidos) |
+| Faixa etária / etapa escolar / perfil profissional, se pertinente | 9º ano | 9º, 1º, 2º e 3º ano |
+| Contexto do público (ex.: escola, programa, comunidade) | Escola pública estadual (E.E. Jornalista Roberto Marinho) | Escola pública estadual (E.E. Professor Milton de Tolosa) |
+
+### Evidências e Resultados da Avaliação
+
+
+| Objetivo / aspecto avaliado | Instrumento ou evidência | Resultado observado | Limitação da evidência |
+| --- | --- | --- | --- |
+| Respostas no Kahoot | Acerto ou erro nas perguntas | Os grupos acertaram uma média de 5 das 7 questões | Não há como ver histórico de respostas no Kahoot |
+| Participação na apresentação | Observação dos alunos durante a apresentação | Poucos alunos faziam interrupções para dúvidas ao longo da apresentação, mostrando novamente desinteresse | Não conseguimos quantificar interesse |
+| Modelos criados no Google Teachable Machine | Taxa de acerto do modelo no reconhecimento dos pokémons | Os grupos criaram bons modelos e tiveram boa assertividade | Não temos acesso as imagens utilizadas para treinar os modelos |
+
+**Modelos desenvolvidos pelos alunos na segunda aplicação:**
+
+**Grupo 1:** https://teachablemachine.withgoogle.com/models/BDFcoe_4W/
+
+**Grupo2:** https://teachablemachine.withgoogle.com/models/cew1Q-m1T/
+
+**Grupo3:** https://teachablemachine.withgoogle.com/models/kzmxmk8T6/
+
+### Análise Comparativa das Duas Aplicações
+
+| Aspecto | Primeira aplicação | Mudança realizada | Segunda aplicação | Aprendizado |
+| --- | --- | --- | --- | --- |
+| Tempo | Não conseguimos concluir a aplicação no tempo previsto | Organizamos melhor os materiais antes da realização | Conseguimos concluir antes do tempo previsto | Organizar os materiais previamente garantiu que erros não atrapalhasse a continuidade |
+| Divisão dos grupos | Os grupos foram divididos de forma desigual, alguns com 6 membros, outros com 4 | Acompanhamos mais aproximado a divisão | Os grupos ficaram com o número de membros previsto | Acompanhar os alunos de perto garante igualdade na competição|
+| Acompanhamento dos grupos na atividade| Os grupos erraram em alguns tópicos que prejudicaram o campeonato | Acompanhamos individualmente cada grupo durante a aplicação da atividade, além de adicionar um passo a passo nos slides | Não houveram mais erros de digitação, importação dos modelos, etc. | Acompanhar os individualmente e mostrar para eles de maneira mais detalhada garante maior chance de sucesso na atividade |
+
+### Resultados, Limitações e Lições Aprendidas
+
+Apesar de termos esquecido de enviar o formulário de Feedback, vamos falar com base na experiência que tivemos com cada aplicação. Na primeira aplicação, estávamos em 5, apresentando para uma sala com 26 alunos (quase todos interessados no projeto), julgamos que ali já havíamos concluído nosso objetivo, apesar dos empecilhos. Na segunda aplicação, estávamos em 2 e apresentamos para 12 alunos, nessa aplicação não houveram erros da nossa parte, a aplicação foi impecável ao nosso julgamento, no entanto, a falta de interesse em boa parte dos alunos foi algo que afetou consideravelmente a aplicação. De maneira geral, consideramos que a primeira aplicação foi mais proveitosa pelo fato dos alunos presentes estarem realmente interessados, mas concluímos que ambas as aplicações tiveram seus objetivos atingidos.
+
+### Continuidade e Possibilidades de Evolução
+
+
+| Evidência ou dificuldade identificada | Melhoria futura sugerida | Prioridade / condição necessária | Como verificar se funcionou |
+| --- | --- | --- | --- |
+| Falta de interesse dos participantes | Conversar com as escolas para realizar um formulário com diversas turmas da escola para atrair apenas os alunos realmente interessados na atividade | Encontrar um(a) coordenador(a) ou professor(a) disposto a ajudar | Verificar o comportamento dos alunos durante a aplicação da atividade, principalmente o engajamento |
+| Falta de participação dos membros do grupo | Garantir um horário que todos do grupo consigam participar | Comunicação clara e evidente entre todos os membros do grupo | Apenas verifique se boa parte do grupo (preferencialmente todos) conseguiram participar das aplicações |
+
+O programa utilizado para o campeonato está com um pequeno problema que, ao abrí-lo em tela cheia, ele buga, se alguém souber arrumar, é algo que pode ser melhorado. Com exceção a isso, consideramos que os materiais e modo de aplicação já estão excelentes, recomendamos que nada seja mudado com relação a isso, a não ser que se julgue necessário ao futuro grupo que venha a trabalhar com o projeto.
+
+Adicionalmente, gostaríamos de sugerir que a disciplina seja realizada nos primeiros semestres, porque notamos que (pelo menos para escolas) o calendário é muito cheio nos segundos semestres (seja por provas escolares de final de ano, vestibulares e SARESP), e mesmo conversando com diversas escolas com antecedência (desde o começo do semestre) nós tivemos muitos problemas em arranjar um horário que encaixasse concomitantemente para nós e para as escolas.
+
+
+
 ### Conclusão
 A presente oficina, focada em Machine Learning e Inteligência Artificial, teve como proposta central difundir conceitos e práticas dessas áreas para estudantes do Ensino Médio. Desenvolvida ao longo deste semestre na disciplina de Extensão IA & Cibersegurança, a iniciativa passou por adaptações naturais durante sua aplicação (como exposições teóricas mais interativas para suscitar a curiosidade da turma e atividades cooperativas para o treinamento de modelos de ML), buscando oferecer uma formação acessível e relevante. A experiência impactou não apenas os estudantes participantes, mas também toda a equipe envolvida na concepção e execução do projeto. Por fim, deixa-se o convite para que futuras edições deem continuidade a essa abordagem, aprofundando os conhecimentos e projetos iniciados pelos alunos.
 
